@@ -1,0 +1,3935 @@
+[
+    {
+        "video_id": "Vht4hoRHEek",
+        "title": "Learn ETL Pipelines in Databricks in Under 1 Hour | Data Engineering in Databricks",
+        "published": "2026-04-28T12:00:57Z",
+        "views": 3834,
+        "likes": 179,
+        "comments": 6,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "SSz7HiyQN1M",
+        "title": "Full End-to-End Data Engineering Project in Databricks",
+        "published": "2026-04-21T12:00:48Z",
+        "views": 8291,
+        "likes": 272,
+        "comments": 17,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "XCPleirm-ZY",
+        "title": "Alex The Analyst April Livestream!",
+        "published": "2026-04-17T16:07:43Z",
+        "views": 4355,
+        "likes": 144,
+        "comments": 2,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "p4pdx6iWotU",
+        "title": "Job Orchestration in Databricks | Data Engineering in Databricks",
+        "published": "2026-04-14T12:01:35Z",
+        "views": 3258,
+        "likes": 88,
+        "comments": 5,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "rW8QT4OStXQ",
+        "title": "Building ETL Pipelines in Databricks | Data Engineering in Databricks",
+        "published": "2026-04-07T12:01:38Z",
+        "views": 8408,
+        "likes": 266,
+        "comments": 10,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "oatwHam_m3I",
+        "title": "ETL vs ELT",
+        "published": "2026-04-02T12:20:59Z",
+        "views": 6642,
+        "likes": 280,
+        "comments": 6,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "hEv5y_s0L3c",
+        "title": "Ingesting Data into Databricks | Data Engineering in Databricks",
+        "published": "2026-03-31T12:00:54Z",
+        "views": 7073,
+        "likes": 239,
+        "comments": 16,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "K_VPF9URZo4",
+        "title": "Semantic Layers in the Age of AI are 100% Needed",
+        "published": "2026-03-24T12:00:30Z",
+        "views": 6843,
+        "likes": 251,
+        "comments": 14,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "GqQakVQCnEo",
+        "title": "Microsoft Copilot Cowork Just Launched | Here's What You Need to Know",
+        "published": "2026-03-17T12:00:26Z",
+        "views": 35249,
+        "likes": 587,
+        "comments": 47,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "uX9ByOx0CGc",
+        "title": "Claude in Excel - Better than Copilot?",
+        "published": "2026-03-10T12:01:38Z",
+        "views": 17417,
+        "likes": 432,
+        "comments": 28,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Lipla15qOmc",
+        "title": "Alex The Analyst March Livestream!",
+        "published": "2026-03-05T15:17:03Z",
+        "views": 4728,
+        "likes": 147,
+        "comments": 6,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "nizvj7xAwq8",
+        "title": "Learn IDP in Databricks in Under 2 Hours!",
+        "published": "2026-03-03T13:01:32Z",
+        "views": 4097,
+        "likes": 105,
+        "comments": 8,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "jvg60_1JSx0",
+        "title": "End-To-End IDP Project in Databricks | PDFs to Useable Data in 30 Minutes",
+        "published": "2026-02-24T13:01:14Z",
+        "views": 6991,
+        "likes": 203,
+        "comments": 6,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "bgi96tG2y9U",
+        "title": "Ai_classify in Databricks",
+        "published": "2026-02-17T13:00:59Z",
+        "views": 3121,
+        "likes": 58,
+        "comments": 6,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "kQ7Es0m82bs",
+        "title": "Ai_extract in Databricks",
+        "published": "2026-02-10T13:01:30Z",
+        "views": 3300,
+        "likes": 74,
+        "comments": 9,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "3rOk2sIp9P4",
+        "title": "Ai_Parse_Document in Databricks | Pulling Text and Tabular Data from PDFs",
+        "published": "2026-02-03T13:00:07Z",
+        "views": 4015,
+        "likes": 104,
+        "comments": 10,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ItzSyfNEptk",
+        "title": "What is IDP in Databricks?",
+        "published": "2026-01-27T13:00:39Z",
+        "views": 4736,
+        "likes": 136,
+        "comments": 10,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "VmU_5RuqUB8",
+        "title": "How to Collaborate in Data Roles | Soft Skills in Tech",
+        "published": "2026-01-20T13:01:05Z",
+        "views": 3622,
+        "likes": 144,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "pzovb0o822Y",
+        "title": "How to Learn to Solve Problems | Problem Solving Lifecycle | Soft Skills in Tech",
+        "published": "2026-01-13T13:01:53Z",
+        "views": 9971,
+        "likes": 447,
+        "comments": 18,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "pOWdsMPeRvo",
+        "title": "Communication in Data Roles | Soft Skills in Tech",
+        "published": "2026-01-06T13:01:46Z",
+        "views": 10105,
+        "likes": 454,
+        "comments": 30,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "mCSbYbXWmH0",
+        "title": "What Does a Data Analyst Do: Meetings, Data, Excel, SQL",
+        "published": "2025-12-30T13:01:41Z",
+        "views": 11665,
+        "likes": 434,
+        "comments": 29,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "JWczuteySBM",
+        "title": "Day in the Life of a Data Analyst: Meetings, SQL, So Much Food",
+        "published": "2025-12-23T13:00:40Z",
+        "views": 11192,
+        "likes": 406,
+        "comments": 34,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "fF8erdGR7S8",
+        "title": "Data Analyst Salary in 2025: $50k to $175k",
+        "published": "2025-12-16T13:01:15Z",
+        "views": 8086,
+        "likes": 283,
+        "comments": 49,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "CoqZTt528ew",
+        "title": "Learn Databricks in Under 2 Hours",
+        "published": "2025-12-09T13:00:23Z",
+        "views": 135980,
+        "likes": 2626,
+        "comments": 127,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "jegmI_hSx84",
+        "title": "Building an End-to-End Data Project in Databricks (Free Edition)",
+        "published": "2025-12-02T13:01:37Z",
+        "views": 33651,
+        "likes": 776,
+        "comments": 38,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "naFraZ1kMi8",
+        "title": "Genie and AI in Databricks",
+        "published": "2025-11-25T13:00:42Z",
+        "views": 16994,
+        "likes": 378,
+        "comments": 22,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "3DZQopaf8xA",
+        "title": "Analyzing Data with SQL and Visualizations in Databricks",
+        "published": "2025-11-18T13:00:07Z",
+        "views": 16756,
+        "likes": 510,
+        "comments": 29,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "QSzqvW4amMc",
+        "title": "Working with Data in Databricks (Free Edition)",
+        "published": "2025-11-11T13:00:54Z",
+        "views": 23150,
+        "likes": 693,
+        "comments": 50,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Nr-pLhF0dmI",
+        "title": "Data is for Decision Making",
+        "published": "2025-11-06T13:22:22Z",
+        "views": 16779,
+        "likes": 789,
+        "comments": 10,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "fNQRQkx1SIQ",
+        "title": "Intro to Databricks (Free Edition) | UI Walkthrough",
+        "published": "2025-11-04T13:01:34Z",
+        "views": 84028,
+        "likes": 2595,
+        "comments": 63,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "AC4L_tbiwB8",
+        "title": "Job Market in 2025: Over Saturated, Low-Paying, Helpless",
+        "published": "2025-10-28T12:00:31Z",
+        "views": 26847,
+        "likes": 830,
+        "comments": 144,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "LkMaNTLG0z0",
+        "title": "I just Turned 30 - What I've learned + Advice for You",
+        "published": "2025-10-21T12:00:48Z",
+        "views": 15350,
+        "likes": 974,
+        "comments": 214,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "0svyXh27sAc",
+        "title": "Analystbuilder.com to practice SQL and Python on your Phone!",
+        "published": "2025-10-20T12:46:38Z",
+        "views": 9991,
+        "likes": 310,
+        "comments": 13,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "cMeYNpFch_A",
+        "title": "Excel is Key!",
+        "published": "2025-10-16T12:15:55Z",
+        "views": 10592,
+        "likes": 431,
+        "comments": 12,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "lLoJHifWTRw",
+        "title": "Learn Git and GitHub in 1 Hour!",
+        "published": "2025-10-14T04:00:57Z",
+        "views": 43166,
+        "likes": 1154,
+        "comments": 39,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "usTbqD3BmyU",
+        "title": "Working with Git and GitHub Together",
+        "published": "2025-10-07T12:01:32Z",
+        "views": 8845,
+        "likes": 163,
+        "comments": 5,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Mh7f4P42IzQ",
+        "title": "Data Viz ain’t all that!",
+        "published": "2025-10-03T11:52:23Z",
+        "views": 12263,
+        "likes": 503,
+        "comments": 5,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "KhORHy58Q-s",
+        "title": "Connecting Git to GitHub",
+        "published": "2025-09-30T12:00:40Z",
+        "views": 13095,
+        "likes": 164,
+        "comments": 8,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Am3TErrQpNs",
+        "title": "Alex The Analyst Q/A Livestream | Come Ask Me Anything",
+        "published": "2025-09-25T14:10:51Z",
+        "views": 3502,
+        "likes": 120,
+        "comments": 7,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_uKv_vxu398",
+        "title": "Branching and Merging in Git",
+        "published": "2025-09-23T12:01:14Z",
+        "views": 5151,
+        "likes": 103,
+        "comments": 2,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "36Uw2DZGIvQ",
+        "title": "Communication is very important",
+        "published": "2025-09-19T12:25:58Z",
+        "views": 7786,
+        "likes": 314,
+        "comments": 13,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "--UrhIxxKFU",
+        "title": "Alex The Analyst Q/A Livestream | Come Ask Me Anything",
+        "published": "2025-09-18T14:14:32Z",
+        "views": 2788,
+        "likes": 134,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "zouVqtlHRHw",
+        "title": "Reverting Back to a Previous Commit in Git",
+        "published": "2025-09-16T12:01:54Z",
+        "views": 8608,
+        "likes": 115,
+        "comments": 3,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ggPljOKc_C4",
+        "title": "Why you’re not getting Interviews",
+        "published": "2025-09-12T11:41:07Z",
+        "views": 9692,
+        "likes": 374,
+        "comments": 5,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "XBhhfz0CUJY",
+        "title": "Alex The Analyst Q/A Livestream | Come Ask Me Anything",
+        "published": "2025-09-12T06:55:47Z",
+        "views": 3116,
+        "likes": 115,
+        "comments": 10,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "SwtL-6w-B5c",
+        "title": "Basics of Git and using VS Code with Git",
+        "published": "2025-09-09T12:00:50Z",
+        "views": 15668,
+        "likes": 334,
+        "comments": 4,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "6KGQpUg-y_8",
+        "title": "Alex The Analyst Q/A Livestream | Come Ask Me Anything",
+        "published": "2025-09-04T14:07:30Z",
+        "views": 3294,
+        "likes": 134,
+        "comments": 7,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "wDRoduig_98",
+        "title": "Installing and Setting up Git and GitHub",
+        "published": "2025-09-02T12:01:51Z",
+        "views": 28877,
+        "likes": 521,
+        "comments": 14,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Rcpidz-jnZQ",
+        "title": "SQL is King",
+        "published": "2025-08-27T11:05:28Z",
+        "views": 19438,
+        "likes": 863,
+        "comments": 21,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "QzvA7r-WndM",
+        "title": "What is Git and GitHub?",
+        "published": "2025-08-26T12:00:54Z",
+        "views": 27183,
+        "likes": 792,
+        "comments": 19,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "yhlqKsYpzgE",
+        "title": "Alex The Analyst Q/A Livestream | Come Ask Me Anything",
+        "published": "2025-08-21T14:09:29Z",
+        "views": 3392,
+        "likes": 129,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "kk5zEOQzTmQ",
+        "title": "Data Visualization and Presentation in R | R for Data Analytics Series",
+        "published": "2025-08-19T12:01:22Z",
+        "views": 5269,
+        "likes": 121,
+        "comments": 13,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "TP2OJuZhbIQ",
+        "title": "Things I Learned as a Data Analyst p1",
+        "published": "2025-08-15T11:46:04Z",
+        "views": 15531,
+        "likes": 551,
+        "comments": 20,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Mi8st3hyMH8",
+        "title": "Alex The Analyst Q/A Livestream | Come Ask Me Anything",
+        "published": "2025-08-14T14:18:24Z",
+        "views": 3075,
+        "likes": 114,
+        "comments": 8,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "vAKs1-EEJ38",
+        "title": "How to Remove Duplicates in an R Dataframe | R for Data Analytics Series",
+        "published": "2025-08-12T12:01:49Z",
+        "views": 3021,
+        "likes": 76,
+        "comments": 3,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "-Z2KjOUcvTA",
+        "title": "Alex The Analyst Q/A Livestream | Come Ask Me Anything",
+        "published": "2025-08-07T14:31:54Z",
+        "views": 3238,
+        "likes": 112,
+        "comments": 19,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "v5jasYkmwZI",
+        "title": "Standardizing and Parsing Dates in R  using Lubridate | R for Data Analytics Series",
+        "published": "2025-08-05T12:01:44Z",
+        "views": 2257,
+        "likes": 54,
+        "comments": 6,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "kqhJff8ruKw",
+        "title": "Traditional applying to jobs is dead.",
+        "published": "2025-08-01T12:53:29Z",
+        "views": 20956,
+        "likes": 848,
+        "comments": 30,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "QR8kxf925IQ",
+        "title": "Alex The Analyst Q/A Livestream | Come Ask Me Anything",
+        "published": "2025-07-31T14:45:09Z",
+        "views": 3504,
+        "likes": 153,
+        "comments": 13,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "klKWFqsqFeI",
+        "title": "Handling Missing Data in R | R for Data Analytics Series",
+        "published": "2025-07-29T12:01:31Z",
+        "views": 3198,
+        "likes": 78,
+        "comments": 7,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "XIWe4vCtHcY",
+        "title": "Alex The Analyst Q/A Livestream | Come Ask Me Anything",
+        "published": "2025-07-24T14:06:55Z",
+        "views": 3862,
+        "likes": 140,
+        "comments": 6,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "PqCp1f0RIaU",
+        "title": "Don’t jump into Power BI first",
+        "published": "2025-07-23T12:47:30Z",
+        "views": 518708,
+        "likes": 10149,
+        "comments": 130,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "0B-lz9VQkYs",
+        "title": "Grouping and Aggregating Data in R | R for Data Analytics Series",
+        "published": "2025-07-22T12:00:02Z",
+        "views": 3054,
+        "likes": 56,
+        "comments": 5,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_YG8b1g-QJA",
+        "title": "Getting Buy-in is a very difficult skill to learn",
+        "published": "2025-07-18T12:11:49Z",
+        "views": 7556,
+        "likes": 228,
+        "comments": 6,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "UT_hTGge_wc",
+        "title": "Alex The Analyst Q/A Livestream | Come Ask Me Anything",
+        "published": "2025-07-17T14:41:40Z",
+        "views": 4663,
+        "likes": 202,
+        "comments": 14,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "A42T_b0gwF4",
+        "title": "Filtering and Ordering Data in R | R for Data Analytics Series",
+        "published": "2025-07-15T12:00:18Z",
+        "views": 4003,
+        "likes": 80,
+        "comments": 6,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "8NfozskpBtY",
+        "title": "If I got hired today here’s exactly what I would do!",
+        "published": "2025-07-11T11:34:46Z",
+        "views": 15443,
+        "likes": 819,
+        "comments": 10,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "lpK71OwmG0s",
+        "title": "Alex The Analyst Q/A Livestream | Come Ask Me Anything",
+        "published": "2025-07-10T14:21:00Z",
+        "views": 5467,
+        "likes": 235,
+        "comments": 19,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "QC1Jased-PA",
+        "title": "Reading and Writing Files in R | R for Data Analytics Series",
+        "published": "2025-07-08T12:00:56Z",
+        "views": 3540,
+        "likes": 82,
+        "comments": 6,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "O5nQKzBb0oc",
+        "title": "Operators in R | R for Data Analytics Series",
+        "published": "2025-07-01T12:00:58Z",
+        "views": 5892,
+        "likes": 120,
+        "comments": 8,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "73S2SJSTgQU",
+        "title": "Basics of R | Environment, Variables, Data Types | R for Data Analytics Series",
+        "published": "2025-06-24T12:00:13Z",
+        "views": 17611,
+        "likes": 196,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "TsnGd6p9oTk",
+        "title": "Installing R and R Studio | R for Data Analytics Series",
+        "published": "2025-06-17T12:00:48Z",
+        "views": 30964,
+        "likes": 397,
+        "comments": 14,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "DsI1vG-kXR8",
+        "title": "Best Resources to Learn Data Analytics in 2025",
+        "published": "2025-06-10T12:00:19Z",
+        "views": 29625,
+        "likes": 1125,
+        "comments": 50,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "4lhPHhPkVLM",
+        "title": "Best Resources to Learn Data Visualization in 2025",
+        "published": "2025-06-03T12:00:19Z",
+        "views": 16458,
+        "likes": 430,
+        "comments": 30,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "dkU5n0G7FRQ",
+        "title": "Best Resources to Learn Excel in 2025",
+        "published": "2025-05-27T12:01:27Z",
+        "views": 22244,
+        "likes": 917,
+        "comments": 15,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "kagUDLvrcZ8",
+        "title": "Best Resources to Learn Python in 2025",
+        "published": "2025-05-20T12:01:32Z",
+        "views": 27589,
+        "likes": 921,
+        "comments": 51,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "P5uJYPjUtlc",
+        "title": "Best Resources to Learn SQL in 2025",
+        "published": "2025-05-13T12:00:49Z",
+        "views": 33827,
+        "likes": 1138,
+        "comments": 36,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "dStNNjOKML4",
+        "title": "How to Practice for General Technical Interviews | Analyst Builder",
+        "published": "2025-05-06T12:01:11Z",
+        "views": 5762,
+        "likes": 193,
+        "comments": 18,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "OQM9x6E3ojo",
+        "title": "How to Lie with Data | Biased Data Collection",
+        "published": "2025-04-29T12:00:46Z",
+        "views": 3798,
+        "likes": 108,
+        "comments": 12,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "z39SB95JbDo",
+        "title": "How to Lie with Data | Correlations",
+        "published": "2025-04-22T12:01:50Z",
+        "views": 3664,
+        "likes": 135,
+        "comments": 18,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "W5CQb7klLCs",
+        "title": "How to Lie with Data | Cherry Picking Data",
+        "published": "2025-04-15T12:00:53Z",
+        "views": 4208,
+        "likes": 165,
+        "comments": 8,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "xb5-UX-jYw0",
+        "title": "How to Lie with Data | Averages",
+        "published": "2025-04-08T12:01:32Z",
+        "views": 4627,
+        "likes": 238,
+        "comments": 15,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "V3ouFOBQP0k",
+        "title": "How to Lie with Data | Percentages and Baseline Numbers",
+        "published": "2025-04-01T12:00:46Z",
+        "views": 4919,
+        "likes": 230,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "oi9W142ELN0",
+        "title": "1 Million YouTube Play Button Unboxing!",
+        "published": "2025-03-25T12:01:10Z",
+        "views": 3749,
+        "likes": 248,
+        "comments": 81,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "5n52mlp9Ym0",
+        "title": "Maven Analytics + Analyst Builder Lifetime Access (Ends March 31st)",
+        "published": "2025-03-24T12:00:07Z",
+        "views": 9638,
+        "likes": 265,
+        "comments": 42,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "hgp91KvbJV4",
+        "title": "How to Lie with Data | Misleading Graphs",
+        "published": "2025-03-18T12:01:07Z",
+        "views": 7879,
+        "likes": 320,
+        "comments": 22,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "1ql4kNv0_qY",
+        "title": "Where to find the Best Healthcare Data",
+        "published": "2025-03-11T12:00:02Z",
+        "views": 11389,
+        "likes": 556,
+        "comments": 26,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "r5512UY3MTc",
+        "title": "1 Million Subscriber Livestream!! Giveaways + Chat",
+        "published": "2025-03-05T17:07:10Z",
+        "views": 10386,
+        "likes": 668,
+        "comments": 68,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "XuOcmjIbFGg",
+        "title": "Taking a look at Real Healthcare Data | ICD11, CPT, HCPCS, Claims",
+        "published": "2025-03-04T13:00:44Z",
+        "views": 14571,
+        "likes": 623,
+        "comments": 35,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Ka2mDrKEAhg",
+        "title": "How to Become a Healthcare Analyst in 2025",
+        "published": "2025-02-25T13:00:21Z",
+        "views": 48424,
+        "likes": 2189,
+        "comments": 216,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "k8nBWL6K884",
+        "title": "What is Healthcare Analytics?",
+        "published": "2025-02-18T13:01:11Z",
+        "views": 43709,
+        "likes": 1811,
+        "comments": 93,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "WpX2F2BS3Qc",
+        "title": "What is Data Cleaning? | Data Fundamentals for Beginners",
+        "published": "2025-02-11T13:00:47Z",
+        "views": 70972,
+        "likes": 1813,
+        "comments": 34,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "cd_jj0IRmaA",
+        "title": "What is Data Collection? | Data Fundamentals for Beginners",
+        "published": "2025-02-04T13:00:52Z",
+        "views": 32422,
+        "likes": 947,
+        "comments": 18,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "OcG0B4ny1cE",
+        "title": "What are File Types? | Data Fundamentals for Beginners",
+        "published": "2025-01-28T13:00:34Z",
+        "views": 19138,
+        "likes": 545,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "hXpt8zj_ajc",
+        "title": "What are Data Types? | Data Fundamentals for Beginners",
+        "published": "2025-01-21T13:00:55Z",
+        "views": 21400,
+        "likes": 612,
+        "comments": 20,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ItZlTixh6Bs",
+        "title": "What are KPIs and Metrics? | Data Fundamental for Beginners",
+        "published": "2025-01-14T13:00:34Z",
+        "views": 47892,
+        "likes": 1625,
+        "comments": 40,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "PEWMgtu-1e4",
+        "title": "What is Data? | Data Fundamentals for Beginners",
+        "published": "2025-01-07T13:00:35Z",
+        "views": 40910,
+        "likes": 1225,
+        "comments": 43,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "hCmEfxy-BXg",
+        "title": "Is Big Tech Overrated in 2025? | Alex The Analyst Show Episode 28",
+        "published": "2024-12-31T13:01:01Z",
+        "views": 9096,
+        "likes": 312,
+        "comments": 67,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "TtCBz1lutsY",
+        "title": "Most Commonly Asked Questions by Aspiring Data Analysts",
+        "published": "2024-12-24T13:00:39Z",
+        "views": 16513,
+        "likes": 768,
+        "comments": 35,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Ihmq-qeA5Pc",
+        "title": "My Career Progression 7+ Years | Recreational Therapist to Data Analyst | Alex The Analyst Show 27",
+        "published": "2024-12-17T13:30:12Z",
+        "views": 9179,
+        "likes": 394,
+        "comments": 126,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "wQQR60KtnFY",
+        "title": "Ultimate Data Analyst Bootcamp [24 Hours!] for FREE | SQL, Excel, Tableau, Power BI, Python, Azure",
+        "published": "2024-12-10T05:00:49Z",
+        "views": 1135493,
+        "likes": 40989,
+        "comments": 1384,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "oHte3qFa-oY",
+        "title": "Learn AWS for Analytics in Under 2 Hours | S3, Athena, Glue, Glue DataBrew, Quicksight",
+        "published": "2024-12-03T13:00:56Z",
+        "views": 45736,
+        "likes": 1151,
+        "comments": 45,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "P7p2OZj9ewU",
+        "title": "Learn Azure for Analytics in Under 90 Minutes | Azure Synapse Analytics, SQL Databases, ADF + More",
+        "published": "2024-11-26T13:00:27Z",
+        "views": 26083,
+        "likes": 595,
+        "comments": 26,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "I0vQ_VLZTWg",
+        "title": "Learn Power BI in Under 3 Hours | Formatting, Visualizations, Dashboards + Full Project",
+        "published": "2024-11-19T13:00:31Z",
+        "views": 736438,
+        "likes": 11561,
+        "comments": 341,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "tnz72ywhCoo",
+        "title": "Coding with R and AI Now on Analyst Builder!",
+        "published": "2024-11-12T13:01:10Z",
+        "views": 6589,
+        "likes": 189,
+        "comments": 16,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "j8FSP8XuFyk",
+        "title": "Learn Tableau in Under 2 hours | Dashboards, Relationships, Visualizations + Mini Project",
+        "published": "2024-11-05T13:01:16Z",
+        "views": 346242,
+        "likes": 5680,
+        "comments": 136,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "zXnQNytHCPM",
+        "title": "Learn Excel in Under 3 Hours | Pivot Tables, Lookups, Data Cleaning",
+        "published": "2024-10-29T12:01:19Z",
+        "views": 165391,
+        "likes": 3610,
+        "comments": 115,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "osA1QpBcxRs",
+        "title": "Nobody cares... so just do it!",
+        "published": "2024-10-24T12:17:57Z",
+        "views": 22906,
+        "likes": 2077,
+        "comments": 61,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Mdq1WWSdUtw",
+        "title": "Learn Pandas in Under 3 Hours | Filtering, Joins, Indexing, Data Cleaning, Visualizations",
+        "published": "2024-10-22T12:00:28Z",
+        "views": 132402,
+        "likes": 2842,
+        "comments": 90,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "CZt2BUpgjgw",
+        "title": "Free Data Analyst Bootcamp 2024",
+        "published": "2024-10-17T11:52:50Z",
+        "views": 18338,
+        "likes": 1242,
+        "comments": 43,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "t1fQBD4B7xk",
+        "title": "Learn Python in Under 3 Hours | Variables, For Loops, Web Scraping + Full Project",
+        "published": "2024-10-15T12:01:10Z",
+        "views": 70716,
+        "likes": 1657,
+        "comments": 57,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "OT1RErkfLNQ",
+        "title": "Learn SQL Beginner to Advanced in Under 4 Hours",
+        "published": "2024-10-08T12:00:27Z",
+        "views": 1454977,
+        "likes": 27529,
+        "comments": 978,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "rxyLC247h6E",
+        "title": "AWS Quicksight | AWS Essentials",
+        "published": "2024-10-01T12:00:58Z",
+        "views": 38593,
+        "likes": 498,
+        "comments": 19,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "AycpRKyRagE",
+        "title": "AWS Glue DataBrew and Glue | AWS Essentials",
+        "published": "2024-09-24T12:00:16Z",
+        "views": 14776,
+        "likes": 215,
+        "comments": 13,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "K2GfrERtliU",
+        "title": "Amazon Athena in AWS | AWS Fundamentals",
+        "published": "2024-09-17T12:00:24Z",
+        "views": 23292,
+        "likes": 376,
+        "comments": 12,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "xmVyaT-RuVo",
+        "title": "Alex Freberg and Ben Rogojan Livestream | Everything Data Analytics and Data Engineering",
+        "published": "2024-09-11T03:20:13Z",
+        "views": 6101,
+        "likes": 199,
+        "comments": 8,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "amb9bciHGSI",
+        "title": "Landing a Data Job Course on Analyst Builder",
+        "published": "2024-09-03T12:00:05Z",
+        "views": 24240,
+        "likes": 826,
+        "comments": 96,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "hgaVi4sOHkM",
+        "title": "S3 Storage in AWS | AWS Essentials",
+        "published": "2024-08-27T12:00:47Z",
+        "views": 18046,
+        "likes": 284,
+        "comments": 14,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "YSjbGET6R1A",
+        "title": "AWS Setup and UI Walkthough | AWS",
+        "published": "2024-08-20T12:00:41Z",
+        "views": 21128,
+        "likes": 384,
+        "comments": 15,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "vDVcXXfc9e8",
+        "title": "Getting Started in Azure Synapse Analytics | Azure Fundamentals",
+        "published": "2024-08-13T12:01:05Z",
+        "views": 45483,
+        "likes": 597,
+        "comments": 19,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Vg6ys_JvXzg",
+        "title": "August Q/A Livestream! Come Ask Me Anything!",
+        "published": "2024-08-09T15:17:26Z",
+        "views": 5376,
+        "likes": 222,
+        "comments": 18,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "sge9qTf8GdY",
+        "title": "Getting Started in Azure Data Factory | Azure Fundamentals",
+        "published": "2024-08-06T12:00:57Z",
+        "views": 61746,
+        "likes": 909,
+        "comments": 41,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "9ur0OpMADuM",
+        "title": "How to use Azure SQL Databases | Azure Fundamentals",
+        "published": "2024-07-30T12:00:10Z",
+        "views": 66424,
+        "likes": 1076,
+        "comments": 35,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "UTMuL_86gSQ",
+        "title": "Complete Data Analyst Roadmap on Analyst Builder | Become a Data Analyst Faster!",
+        "published": "2024-07-25T12:00:34Z",
+        "views": 63469,
+        "likes": 1766,
+        "comments": 167,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "sEImMaovc1Q",
+        "title": "Blob Storage and Storage Accounts in Azure | Azure Fundamentals",
+        "published": "2024-07-23T12:01:00Z",
+        "views": 23817,
+        "likes": 415,
+        "comments": 14,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ZYps6TmBkWk",
+        "title": "Azure Account Setup + $200 Free Credits | Azure Fundamentals",
+        "published": "2024-07-16T12:00:38Z",
+        "views": 36247,
+        "likes": 660,
+        "comments": 31,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "zv1nfZTYpio",
+        "title": "Building a Fully Interactive Web App using Shiny for Python",
+        "published": "2024-07-09T12:01:07Z",
+        "views": 18746,
+        "likes": 412,
+        "comments": 25,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "rn0dSsYXhIE",
+        "title": "Shiny for Python Components and Layouts | Customizing You Web App",
+        "published": "2024-07-02T12:01:00Z",
+        "views": 6781,
+        "likes": 183,
+        "comments": 13,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "siHou7lObbo",
+        "title": "Shiny for Python Setup and Install | Deploying First Shiny App",
+        "published": "2024-06-25T12:00:53Z",
+        "views": 16922,
+        "likes": 386,
+        "comments": 41,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "wJiJXD7MVoY",
+        "title": "Is the Economy on the Brink of a Recession? | Let's Look at the Data!",
+        "published": "2024-06-18T12:00:06Z",
+        "views": 13870,
+        "likes": 809,
+        "comments": 130,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "BzwAZ1k3WEY",
+        "title": "Top 5 Most Common Excel Functions in Excel",
+        "published": "2024-06-11T12:00:10Z",
+        "views": 10316,
+        "likes": 406,
+        "comments": 9,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "5q2u8__sVhs",
+        "title": "5 Awesome Excel Functions You've Probably Never Heard Of",
+        "published": "2024-06-04T12:00:09Z",
+        "views": 7094,
+        "likes": 246,
+        "comments": 17,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "UJbNEH0_nGY",
+        "title": "How to Create Custom Functions in Excel | Lambda Functions",
+        "published": "2024-05-28T12:00:23Z",
+        "views": 9524,
+        "likes": 265,
+        "comments": 12,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "oz2K4HUNMW4",
+        "title": "Top 5 Most Popular Functions In Microsoft Excel",
+        "published": "2024-05-21T12:00:53Z",
+        "views": 18005,
+        "likes": 470,
+        "comments": 27,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Y-4ri9QjsTI",
+        "title": "Infrastructure of Analyst Builder | Entire Tech Stack | Part 3",
+        "published": "2024-05-14T12:00:28Z",
+        "views": 7531,
+        "likes": 93,
+        "comments": 10,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "F5v2dRYU5IA",
+        "title": "2 Hour Data Analyst Interview Masterclass | Interview Better Than The Competition",
+        "published": "2024-05-07T15:16:53Z",
+        "views": 144126,
+        "likes": 4312,
+        "comments": 101,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_R6K1aNtKpE",
+        "title": "Challenges of Creating Analyst Builder | Challenges of a Startup | Part 2",
+        "published": "2024-05-07T12:00:30Z",
+        "views": 2662,
+        "likes": 65,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "5tKmTdvEAVk",
+        "title": "How We Started Analyst Builder | How We Created It | Part 1",
+        "published": "2024-04-30T12:00:07Z",
+        "views": 6989,
+        "likes": 216,
+        "comments": 35,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "QYd-RtK58VQ",
+        "title": "MySQL Exploratory Data Analysis | Full Project",
+        "published": "2024-04-23T12:00:21Z",
+        "views": 179636,
+        "likes": 4122,
+        "comments": 186,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "c5ko0sedE7k",
+        "title": "750k Subscriber Livestream! | Giveaways | Songs | Q/A",
+        "published": "2024-04-18T18:35:41Z",
+        "views": 5212,
+        "likes": 229,
+        "comments": 13,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "4UltKCnnnTA",
+        "title": "Data Cleaning in MySQL | Full Project",
+        "published": "2024-04-16T12:00:05Z",
+        "views": 450216,
+        "likes": 9354,
+        "comments": 1235,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "BV5ckMNNvi4",
+        "title": "How to get Promoted as a Data Analyst | Alex The Analyst Show Episode 26",
+        "published": "2024-04-09T12:00:08Z",
+        "views": 9406,
+        "likes": 294,
+        "comments": 87,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "QMUZ5HfWMRc",
+        "title": "Triggers and Events in MySQL | Advanced MySQL Series",
+        "published": "2024-04-02T12:00:19Z",
+        "views": 166263,
+        "likes": 5190,
+        "comments": 189,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "7b8ViCqD9JM",
+        "title": "How to give up on the job search fast",
+        "published": "2024-03-27T12:19:35Z",
+        "views": 32167,
+        "likes": 2303,
+        "comments": 37,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "7vnxpcqmqNQ",
+        "title": "Stored Procedures in MySQL | Advanced MySQL Series",
+        "published": "2024-03-26T12:00:12Z",
+        "views": 177119,
+        "likes": 3255,
+        "comments": 103,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "uEk07jXdKOo",
+        "title": "Temp Tables in MySQL | Advanced MySQL Series",
+        "published": "2024-03-19T12:00:56Z",
+        "views": 115171,
+        "likes": 2358,
+        "comments": 82,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "UC7uvOqcUTs",
+        "title": "CTEs in MySQL | Advanced MySQL Series",
+        "published": "2024-03-12T12:00:23Z",
+        "views": 200558,
+        "likes": 3174,
+        "comments": 94,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "1KEbiqRWOkA",
+        "title": "7 Mistakes to Avoid During Your Data Analyst Job Search",
+        "published": "2024-03-05T13:00:01Z",
+        "views": 20454,
+        "likes": 759,
+        "comments": 50,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "UOBTLzWY1vs",
+        "title": "#DataAnalyst #AnalystBuilder #SQL",
+        "published": "2024-03-01T13:43:29Z",
+        "views": 23965,
+        "likes": 1576,
+        "comments": 19,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "8zOkBTs0yxs",
+        "title": "Q/A Livestream | February Livestream | Ask Me Anything!",
+        "published": "2024-02-29T17:10:18Z",
+        "views": 5701,
+        "likes": 189,
+        "comments": 7,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "7NBt0V8ebGk",
+        "title": "Window Functions in MySQL | Intermediate MySQL",
+        "published": "2024-02-27T13:00:08Z",
+        "views": 237669,
+        "likes": 6246,
+        "comments": 167,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "FGC0cCAgGu0",
+        "title": "Twitter making me tear up over here 🥹",
+        "published": "2024-02-23T13:34:27Z",
+        "views": 8532,
+        "likes": 320,
+        "comments": 12,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Vj6RqA_X-IE",
+        "title": "Subqueries in MySQL | Intermediate MySQL",
+        "published": "2024-02-20T13:00:32Z",
+        "views": 196127,
+        "likes": 3074,
+        "comments": 111,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "RYIiOG4LsvQ",
+        "title": "Case Statements in MySQL | Intermediate MySQL",
+        "published": "2024-02-13T13:00:19Z",
+        "views": 176028,
+        "likes": 3029,
+        "comments": 143,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "5y7tLNPVJPA",
+        "title": "We did our best",
+        "published": "2024-02-08T13:59:09Z",
+        "views": 8183,
+        "likes": 252,
+        "comments": 5,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_nf56aMPdZE",
+        "title": "Microsoft Copilot Full Review | AI in Word, PowerPoint, Excel and More!",
+        "published": "2024-02-06T13:00:35Z",
+        "views": 88676,
+        "likes": 1042,
+        "comments": 52,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "XbDRYzYUmMo",
+        "title": "Top 5 Emerging Trends in 2024 | CareerFoundry Webinar",
+        "published": "2024-01-30T17:30:05Z",
+        "views": 13529,
+        "likes": 474,
+        "comments": 10,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "KRXSJb9ql1Y",
+        "title": "String Functions in MySQL | Intermediate MySQL Series",
+        "published": "2024-01-30T13:00:17Z",
+        "views": 197232,
+        "likes": 3319,
+        "comments": 97,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "iTQW_nDp938",
+        "title": "Unions in MySQL | Intermediate MySQL",
+        "published": "2024-01-23T13:00:41Z",
+        "views": 189885,
+        "likes": 3278,
+        "comments": 103,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "lXQzD09BOH0",
+        "title": "Joins in MySQL | Intermediate MySQL",
+        "published": "2024-01-16T13:00:42Z",
+        "views": 415179,
+        "likes": 5731,
+        "comments": 221,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "xtC3212t4hI",
+        "title": "Is my background in Data Analytics?",
+        "published": "2024-01-15T14:22:09Z",
+        "views": 34506,
+        "likes": 2249,
+        "comments": 33,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "KZKizyBS9YM",
+        "title": "Solving VERY HARD SQL Interview Questions on Analyst Builder",
+        "published": "2024-01-11T13:00:16Z",
+        "views": 26799,
+        "likes": 645,
+        "comments": 23,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "I0_ca6iyo6w",
+        "title": "Solving HARD SQL Interview Questions on Analyst Builder",
+        "published": "2024-01-09T13:00:24Z",
+        "views": 35182,
+        "likes": 714,
+        "comments": 37,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "GZS7AgQ4Ksg",
+        "title": "Hard Skills vs Soft Skills",
+        "published": "2024-01-08T13:06:02Z",
+        "views": 17924,
+        "likes": 1065,
+        "comments": 7,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "fT-8mRf_-Hk",
+        "title": "Solving Medium SQL Interview Questions on Analyst Builder",
+        "published": "2024-01-04T13:00:28Z",
+        "views": 38659,
+        "likes": 859,
+        "comments": 50,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ZHaYOC0H5KE",
+        "title": "Solving Easy SQL Interview Questions on Analyst Builder",
+        "published": "2024-01-02T13:00:25Z",
+        "views": 74330,
+        "likes": 1592,
+        "comments": 60,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "K0-8G3DgjA4",
+        "title": "How I Would Become a Data Analyst if I had to Start Over in 2024 | 6 Month Plan",
+        "published": "2023-12-26T13:00:10Z",
+        "views": 451626,
+        "likes": 17461,
+        "comments": 540,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ZnAydTqCtFU",
+        "title": "Limit + Aliasing in MySQL | MySQL Beginner Series",
+        "published": "2023-12-19T13:00:24Z",
+        "views": 203929,
+        "likes": 3795,
+        "comments": 120,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "qPOmj22QX04",
+        "title": "Practice SQL and Python right on your Phone!",
+        "published": "2023-12-13T16:12:42Z",
+        "views": 10932,
+        "likes": 640,
+        "comments": 20,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "XD1ul5fpnGI",
+        "title": "Analyst Builder Full Launch! | The Learning Platform Built for Data Analysts",
+        "published": "2023-12-12T13:00:21Z",
+        "views": 26128,
+        "likes": 1035,
+        "comments": 112,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "kifhSqep9UM",
+        "title": "Analyst Builder Full Launch LiveStream | 20% Off Code & Giveaways",
+        "published": "2023-12-11T19:04:05Z",
+        "views": 12095,
+        "likes": 475,
+        "comments": 14,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "dCNjUOc1cBY",
+        "title": "Having vs Where in MySQL | Beginner MySQL Series",
+        "published": "2023-12-05T13:00:35Z",
+        "views": 244402,
+        "likes": 4159,
+        "comments": 69,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "lEjmgE-hogg",
+        "title": "#Excel is Frustrating",
+        "published": "2023-11-29T18:00:02Z",
+        "views": 13165,
+        "likes": 796,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "qxj3dx0c7RM",
+        "title": "7 Mistakes to Avoid in Your Data Analytics Job Search | CareerFoundry Webinar",
+        "published": "2023-11-28T17:36:39Z",
+        "views": 14342,
+        "likes": 430,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "zgYqUP_PhQo",
+        "title": "Group By + Order By in MySQL | Beginner MySQL Series",
+        "published": "2023-11-28T13:00:57Z",
+        "views": 326010,
+        "likes": 5380,
+        "comments": 120,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "MARn_mssG4A",
+        "title": "Where Clause in MySQL | Beginner MySQL Series",
+        "published": "2023-11-21T13:00:24Z",
+        "views": 355401,
+        "likes": 5509,
+        "comments": 174,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "TGAUZQJaQbQ",
+        "title": "Why Data Analysts Hate Using Excel",
+        "published": "2023-11-14T13:00:21Z",
+        "views": 26666,
+        "likes": 970,
+        "comments": 139,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "HYD8KjPB9F8",
+        "title": "Select Statement in MySQL | Beginner MySQL Series",
+        "published": "2023-11-07T13:00:11Z",
+        "views": 554765,
+        "likes": 6777,
+        "comments": 238,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "wgRwITQHszU",
+        "title": "Installing MySQL and Creating Databases | MySQL for Beginners",
+        "published": "2023-10-31T12:00:54Z",
+        "views": 1564594,
+        "likes": 19552,
+        "comments": 2213,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "1LG65qXfeQY",
+        "title": "Python Beginner to Advanced in One Hour | CareerFoundry Webinar",
+        "published": "2023-10-26T16:30:05Z",
+        "views": 27537,
+        "likes": 991,
+        "comments": 12,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "QzLz-W29Tww",
+        "title": "How to Start a Data YouTube Channel",
+        "published": "2023-10-24T12:00:30Z",
+        "views": 10210,
+        "likes": 444,
+        "comments": 45,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ukIUVW2E-n0",
+        "title": "600k Livestream! | Analyst Builder Giveaways | Songs | My Mom is Joining!",
+        "published": "2023-10-20T16:18:10Z",
+        "views": 5172,
+        "likes": 237,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "aofB2t5o2ao",
+        "title": "Consulting and Freelancing in Data Analytics | ATA Show: Episode 25",
+        "published": "2023-10-17T12:00:04Z",
+        "views": 23698,
+        "likes": 890,
+        "comments": 292,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "-DwpkgtJjGw",
+        "title": "Data Analyst vs Business Analyst",
+        "published": "2023-10-13T13:37:21Z",
+        "views": 185550,
+        "likes": 8682,
+        "comments": 65,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "h4KTy2wxYcQ",
+        "title": "First Look at Analyst Builder! | The All-in-One Platform for Data Analysts | Beta Launch Coming Soon",
+        "published": "2023-10-10T12:00:36Z",
+        "views": 32417,
+        "likes": 852,
+        "comments": 212,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "LaRXtE4OG9A",
+        "title": "#DataAnalysis #DataAnalyst #DataRealities",
+        "published": "2023-10-09T12:11:16Z",
+        "views": 37815,
+        "likes": 2088,
+        "comments": 27,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "J0PcCv9f4JQ",
+        "title": "#DataAnalyst #DataCareers #DataAnalysis",
+        "published": "2023-10-05T12:13:45Z",
+        "views": 18444,
+        "likes": 1334,
+        "comments": 32,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_DGn-7134i0",
+        "title": "Data Analyst vs Data Engineer | Responsibilities, Salaries, Skills, Education",
+        "published": "2023-10-03T12:00:26Z",
+        "views": 38637,
+        "likes": 844,
+        "comments": 45,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "EflE8U30pBo",
+        "title": "Data Analyst Q/A Livestream | September Livestream | Ask Me Anything!",
+        "published": "2023-09-28T16:09:03Z",
+        "views": 9028,
+        "likes": 284,
+        "comments": 21,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "j_sHaBJEHMk",
+        "title": "#Salary #DataAnalyst #SalaryNegotiation",
+        "published": "2023-09-28T12:37:36Z",
+        "views": 15188,
+        "likes": 992,
+        "comments": 7,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "xuyKzpJ2SaY",
+        "title": "AI and Analytics with SAS | SAS Explore Recap",
+        "published": "2023-09-26T12:00:49Z",
+        "views": 27197,
+        "likes": 562,
+        "comments": 33,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "D0mEy6bJ2lA",
+        "title": "My Very First Video",
+        "published": "2023-09-25T13:13:18Z",
+        "views": 10024,
+        "likes": 505,
+        "comments": 28,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "GaoAc3-hScQ",
+        "title": "#DataAnalyst #CareerPath",
+        "published": "2023-09-22T11:45:01Z",
+        "views": 116185,
+        "likes": 6176,
+        "comments": 44,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "bxIF9X9k2IE",
+        "title": "Data Analyst vs Data Scientist | Responsibilities, Salaries, Skills, Education",
+        "published": "2023-09-19T12:00:34Z",
+        "views": 49279,
+        "likes": 1201,
+        "comments": 54,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "z_xWpa88R0A",
+        "title": "#Excel #DataAnalyst #DataAnalysis",
+        "published": "2023-09-18T11:38:11Z",
+        "views": 21703,
+        "likes": 1427,
+        "comments": 22,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "7PoZBuIUnEU",
+        "title": "Data Analyst vs Business Analyst | Responsibilities, Salaries, Skills, Education",
+        "published": "2023-09-12T12:00:07Z",
+        "views": 48716,
+        "likes": 1662,
+        "comments": 100,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "fq1-e-GbihE",
+        "title": "#DataAnalysis #DataAnalyst",
+        "published": "2023-09-07T11:57:32Z",
+        "views": 21453,
+        "likes": 1493,
+        "comments": 23,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Xkb6h3YXl_c",
+        "title": "Hard Skills vs Soft Skills in the Data World | Which is More Important?",
+        "published": "2023-09-05T12:00:34Z",
+        "views": 16669,
+        "likes": 722,
+        "comments": 30,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "qDprq7Xbrqw",
+        "title": "Entry Level vs Mid Level vs Senior Level Data Analyst | Responsibilities, Salary, Education, Skills",
+        "published": "2023-08-29T04:00:33Z",
+        "views": 46975,
+        "likes": 1988,
+        "comments": 112,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "UOHxb9ndpMM",
+        "title": "#DataAnalyst #DataAnalysis #Promotion",
+        "published": "2023-08-28T11:53:52Z",
+        "views": 11326,
+        "likes": 637,
+        "comments": 10,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_h_A_n8Z9QQ",
+        "title": "#DataAnalyst #DataAnalysis",
+        "published": "2023-08-24T11:53:05Z",
+        "views": 21925,
+        "likes": 1429,
+        "comments": 54,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_oCUSMX4_3k",
+        "title": "Regular Expression Use Cases in Python",
+        "published": "2023-08-22T12:00:35Z",
+        "views": 13106,
+        "likes": 307,
+        "comments": 24,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "OnS01G8W6nw",
+        "title": "Data Analyst Q/A Livestream | August Livestream | Ask Me Anything!",
+        "published": "2023-08-18T14:23:24Z",
+        "views": 8532,
+        "likes": 318,
+        "comments": 25,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ugkyfUTc6AU",
+        "title": "#DataAnalystSalary #DataAnalysis",
+        "published": "2023-08-17T12:35:34Z",
+        "views": 57847,
+        "likes": 3885,
+        "comments": 49,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "eON-PNPae8Y",
+        "title": "How to Work with Recruiters on LinkedIn",
+        "published": "2023-08-15T12:00:34Z",
+        "views": 52963,
+        "likes": 2462,
+        "comments": 90,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "41nX2ZgGzcE",
+        "title": "#dataanalysis #dataportfolio",
+        "published": "2023-08-14T12:12:00Z",
+        "views": 49914,
+        "likes": 3597,
+        "comments": 29,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Le35Qsgs2lM",
+        "title": "#wife #careerchange #dataanalysis",
+        "published": "2023-08-11T13:13:22Z",
+        "views": 22596,
+        "likes": 2017,
+        "comments": 52,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "nufF-juSZxU",
+        "title": "LINK: https://www.youtube.com/playlist?list=PLUaB-1hjhk8FE_XZ87vPPSfHqb6OcM0cF",
+        "published": "2023-08-09T13:11:45Z",
+        "views": 9095,
+        "likes": 763,
+        "comments": 43,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "9NB5u17qiDY",
+        "title": "Regular Expression Character Classes in Python",
+        "published": "2023-08-08T12:00:05Z",
+        "views": 17197,
+        "likes": 278,
+        "comments": 13,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "YDvJqgBv0Uc",
+        "title": "#Recruiters #dataanalysis #data",
+        "published": "2023-08-03T11:56:30Z",
+        "views": 19009,
+        "likes": 1231,
+        "comments": 24,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "j6A28L6Tmxw",
+        "title": "Regular Expression Metacharacters in Python",
+        "published": "2023-08-01T12:00:26Z",
+        "views": 15411,
+        "likes": 365,
+        "comments": 9,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "W_s4c1vLGXM",
+        "title": "How much do Data Analysts make? #dataanalyst #dataanalystsalary",
+        "published": "2023-07-31T13:07:06Z",
+        "views": 22688,
+        "likes": 853,
+        "comments": 42,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "DWte9zjGl0I",
+        "title": "Do you need to learn SQL if you can do everything in Python?  #Python #dataanalysis #SQL",
+        "published": "2023-07-28T12:48:19Z",
+        "views": 77081,
+        "likes": 3853,
+        "comments": 49,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "EzeeypMKx7o",
+        "title": "Regular Expression Methods in Python",
+        "published": "2023-07-25T12:00:19Z",
+        "views": 28109,
+        "likes": 536,
+        "comments": 15,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "OISvlkfbntY",
+        "title": "What are Hiring Managers Looking For? | Nail the Interview Process!",
+        "published": "2023-07-18T12:00:17Z",
+        "views": 49510,
+        "likes": 1664,
+        "comments": 77,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "8dTpNajxaH0",
+        "title": "Scraping Data from a Real Website | Web Scraping in Python",
+        "published": "2023-07-11T12:00:07Z",
+        "views": 770478,
+        "likes": 13571,
+        "comments": 556,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "oreAsJTNcsA",
+        "title": "SQL Beginner to Advanced in One Hour | CareerFoundry Webinar",
+        "published": "2023-07-06T17:20:05Z",
+        "views": 242347,
+        "likes": 6657,
+        "comments": 120,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "xjA1HjvmoMY",
+        "title": "Find and Find_All | Web Scraping in Python",
+        "published": "2023-07-04T12:00:49Z",
+        "views": 109941,
+        "likes": 2736,
+        "comments": 51,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "LO7hzmoHEIE",
+        "title": "500k Livestream!!",
+        "published": "2023-06-28T17:11:25Z",
+        "views": 6297,
+        "likes": 382,
+        "comments": 24,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "bargNl2WeN4",
+        "title": "BeautifulSoup + Requests | Web Scraping in Python",
+        "published": "2023-06-27T12:00:28Z",
+        "views": 269370,
+        "likes": 4700,
+        "comments": 85,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "q-kbzWjyPak",
+        "title": "Inspecting Web Pages with HTML | Web Scraping in Python",
+        "published": "2023-06-20T12:00:43Z",
+        "views": 103164,
+        "likes": 2480,
+        "comments": 45,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "PExdWWcxmro",
+        "title": "Best Places to Find Datasets for Your Projects",
+        "published": "2023-06-13T12:00:16Z",
+        "views": 272192,
+        "likes": 6546,
+        "comments": 106,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Liv6eeb1VfE",
+        "title": "Exploratory Data Analysis in Pandas | Python Pandas Tutorials",
+        "published": "2023-06-06T12:00:14Z",
+        "views": 242254,
+        "likes": 5233,
+        "comments": 263,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "fHK4nHbUtj0",
+        "title": "Data Analyst Q/A Livestream | May Livestream | Ask Me Anything!",
+        "published": "2023-05-30T16:34:20Z",
+        "views": 10283,
+        "likes": 362,
+        "comments": 20,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "5l2d_Rv0odE",
+        "title": "What is Microsoft Fabric? | New Data Analytics Platform!",
+        "published": "2023-05-29T12:00:07Z",
+        "views": 381563,
+        "likes": 6813,
+        "comments": 175,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "bDhvCp3_lYw",
+        "title": "Data Cleaning in Pandas | Python Pandas Tutorials",
+        "published": "2023-05-23T12:30:17Z",
+        "views": 563785,
+        "likes": 12937,
+        "comments": 553,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "IMU1V-JugKo",
+        "title": "The Ultimate Data Analytics Career Plan for 2023 | CareerFoundry Webinar",
+        "published": "2023-05-16T16:18:56Z",
+        "views": 59166,
+        "likes": 1868,
+        "comments": 52,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "FpgkpjSyBOw",
+        "title": "State of AI in Analytics | Will AI be the End of Data Analysts?",
+        "published": "2023-05-15T12:30:11Z",
+        "views": 47416,
+        "likes": 1385,
+        "comments": 376,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "6jtS3Hz19kc",
+        "title": "Google Bard Got An Upgrade! + Google's New AI Announcements!",
+        "published": "2023-05-12T12:15:00Z",
+        "views": 33404,
+        "likes": 793,
+        "comments": 78,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "JpSMse3eVVg",
+        "title": "Creating Visualizations using Pandas Library | Python Pandas Tutorials",
+        "published": "2023-05-09T11:30:06Z",
+        "views": 119940,
+        "likes": 2591,
+        "comments": 53,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "TPivN7tpdwc",
+        "title": "Merging DataFrames in Pandas | Python Pandas Tutorials",
+        "published": "2023-05-02T12:06:33Z",
+        "views": 187937,
+        "likes": 3989,
+        "comments": 90,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "kky9MMydnOA",
+        "title": "Data Analyst Q/A Livestream | April Livestream | Ask Me Anything!",
+        "published": "2023-04-27T16:32:02Z",
+        "views": 10348,
+        "likes": 337,
+        "comments": 27,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "2izXQUoXyjA",
+        "title": "How to Integrate ChatGPT in Jupyter Notebooks for Free!",
+        "published": "2023-04-25T11:30:01Z",
+        "views": 68960,
+        "likes": 1279,
+        "comments": 60,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "zilfrWwbteQ",
+        "title": "7 Ways to Use ChatGPT for Analytics | Webinar",
+        "published": "2023-04-18T16:18:50Z",
+        "views": 39512,
+        "likes": 1073,
+        "comments": 30,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "PJINexERxOs",
+        "title": "Google Business Intelligence Professional Certification Review",
+        "published": "2023-04-18T11:30:08Z",
+        "views": 48544,
+        "likes": 1300,
+        "comments": 74,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "gTf2GLEhKgA",
+        "title": "Google Advanced Data Analytics Professional Certificate First Look | Is it Worth it?",
+        "published": "2023-04-10T11:30:21Z",
+        "views": 165139,
+        "likes": 4605,
+        "comments": 402,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "VRmXto2YA2I",
+        "title": "Group By and Aggregate Functions in Pandas | Python Pandas Tutorials",
+        "published": "2023-04-04T11:30:10Z",
+        "views": 155158,
+        "likes": 3659,
+        "comments": 153,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "6yNsc7JVPJE",
+        "title": "Top 5 Biggest Mistakes Beginner Data Analysts Make",
+        "published": "2023-03-28T11:30:04Z",
+        "views": 40044,
+        "likes": 1794,
+        "comments": 79,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "mBCG9J1TVTc",
+        "title": "Indexes in Pandas | Python Pandas Tutorials",
+        "published": "2023-03-21T11:30:30Z",
+        "views": 94103,
+        "likes": 2084,
+        "comments": 57,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "WizLaDdsHUs",
+        "title": "Create the Perfect Data Analyst Resume | Free Templates!",
+        "published": "2023-03-14T11:30:10Z",
+        "views": 260871,
+        "likes": 6890,
+        "comments": 262,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "kB7FV-ijdqE",
+        "title": "Filtering Columns and Rows in Pandas | Python Pandas Tutorials",
+        "published": "2023-03-07T12:30:30Z",
+        "views": 151296,
+        "likes": 3065,
+        "comments": 73,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "dFA0E-6xT_M",
+        "title": "Data Analyst Q/A Livestream | March Livestream | Ask Me Anything!",
+        "published": "2023-03-02T16:27:46Z",
+        "views": 11224,
+        "likes": 392,
+        "comments": 33,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "dUpyC40cF6Q",
+        "title": "Reading in Files in Pandas | Python Pandas Tutorials",
+        "published": "2023-02-28T12:30:18Z",
+        "views": 308085,
+        "likes": 4869,
+        "comments": 128,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "gs0FNQR0njI",
+        "title": "Building an Automated File Sorter in File Explorer using Python | Python Projects for Beginners",
+        "published": "2023-02-21T12:32:29Z",
+        "views": 97697,
+        "likes": 2107,
+        "comments": 103,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "C75TROiiEa0",
+        "title": "ChatGPT for Data Analysts | Best Use Cases + Analyzing a Dataset",
+        "published": "2023-02-14T12:30:08Z",
+        "views": 451209,
+        "likes": 8281,
+        "comments": 218,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "rGx1QNdYzvs",
+        "title": "FREE Data Analyst Bootcamp!!",
+        "published": "2023-02-07T12:30:11Z",
+        "views": 2700255,
+        "likes": 58682,
+        "comments": 2451,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "CUBfrdDwznQ",
+        "title": "How to Become a Data Analyst in 2023 (Completely FREE!)",
+        "published": "2023-01-31T12:30:06Z",
+        "views": 1553885,
+        "likes": 49180,
+        "comments": 1653,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "L-QnW_BZT3c",
+        "title": "Live Portfolio Review with Alex the Analyst!  | Live Webinar",
+        "published": "2023-01-25T17:14:49Z",
+        "views": 17910,
+        "likes": 632,
+        "comments": 23,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "S76iS03nGis",
+        "title": "DIY Data Analyst Curriculum using Udemy (Under $75)",
+        "published": "2023-01-24T12:30:13Z",
+        "views": 42728,
+        "likes": 1494,
+        "comments": 120,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "RBEgsEVO3T8",
+        "title": "Reviewing Maven Analytics Free Portfolio Website",
+        "published": "2023-01-17T12:30:08Z",
+        "views": 31143,
+        "likes": 881,
+        "comments": 49,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "gCG07l6Fu-U",
+        "title": "5 Study Hacks for Beginner Data Analysts! | Live Webinar",
+        "published": "2023-01-16T17:25:08Z",
+        "views": 46820,
+        "likes": 1346,
+        "comments": 36,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "DXwFsxCtukg",
+        "title": "DIY Data Analyst Curriculum using Coursera in 2023",
+        "published": "2023-01-10T12:30:03Z",
+        "views": 66657,
+        "likes": 3035,
+        "comments": 220,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ey1VNjU0YbM",
+        "title": "Building a BMI Calculator with Python | Python Projects for Beginners",
+        "published": "2023-01-03T12:30:12Z",
+        "views": 123465,
+        "likes": 2447,
+        "comments": 98,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "0MKcCHrTo0c",
+        "title": "Reading, Writing, and Appending Files in Python | Python for Beginners",
+        "published": "2022-12-27T13:00:00Z",
+        "views": 16191,
+        "likes": 405,
+        "comments": 14,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "bVJfQAe-UP4",
+        "title": "Why I Quit my 125k Analytics Job",
+        "published": "2022-12-20T12:00:33Z",
+        "views": 158481,
+        "likes": 8667,
+        "comments": 846,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_2OknmkngkQ",
+        "title": "Data Analyst Q/A Livestream + Special Guest! | December Livestream",
+        "published": "2022-12-17T14:16:05Z",
+        "views": 5129,
+        "likes": 166,
+        "comments": 15,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "B63bN2cLVLM",
+        "title": "Converting Data Types in Python | Python for Beginners",
+        "published": "2022-12-13T12:00:06Z",
+        "views": 76034,
+        "likes": 1904,
+        "comments": 44,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "zvzjaqMBEso",
+        "title": "Functions in Python | Python for Beginners",
+        "published": "2022-12-06T12:00:36Z",
+        "views": 140655,
+        "likes": 2850,
+        "comments": 52,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ECduJk00mUU",
+        "title": "While Loops in Python | Python for Beginners",
+        "published": "2022-11-29T12:00:07Z",
+        "views": 130910,
+        "likes": 2978,
+        "comments": 51,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "zmIdC0_0BgY",
+        "title": "For Loops in Python | Python for Beginners",
+        "published": "2022-11-22T12:00:48Z",
+        "views": 114163,
+        "likes": 2423,
+        "comments": 43,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "eP8-mo5jRrY",
+        "title": "Data Analyst Q/A Livestream | November Livestream",
+        "published": "2022-11-16T02:06:22Z",
+        "views": 6334,
+        "likes": 197,
+        "comments": 18,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "-BOBedcjySI",
+        "title": "If Else Statements in Python | Python for Beginners",
+        "published": "2022-11-15T12:00:00Z",
+        "views": 108846,
+        "likes": 2286,
+        "comments": 38,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "lPVke-p4S7s",
+        "title": "Comparison, Logical, and Membership Operators in Python | Python for Beginners",
+        "published": "2022-11-08T12:00:35Z",
+        "views": 94381,
+        "likes": 2215,
+        "comments": 24,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ppsCxnNm-JI",
+        "title": "Data Types in Python | Python for Beginners",
+        "published": "2022-11-01T11:00:37Z",
+        "views": 228513,
+        "likes": 4844,
+        "comments": 108,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "rVhHGPDzEck",
+        "title": "Data Analyst Q/A Livestream | October Livestream",
+        "published": "2022-10-31T01:22:29Z",
+        "views": 5764,
+        "likes": 180,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "pHOH7UfOhbE",
+        "title": "Variables in Python | Python for Beginners",
+        "published": "2022-10-25T11:00:27Z",
+        "views": 204355,
+        "likes": 4112,
+        "comments": 90,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "sXHIIW3Wt84",
+        "title": "300k Livestream! | Giveaways for People in Chat | Bring Your Wine",
+        "published": "2022-10-19T10:56:23Z",
+        "views": 5285,
+        "likes": 240,
+        "comments": 21,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "WUeBzT43JyY",
+        "title": "Installing Jupyter Notebooks/Anaconda | Python for Beginners",
+        "published": "2022-10-18T11:00:30Z",
+        "views": 655692,
+        "likes": 9045,
+        "comments": 228,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "DVs9u15htXU",
+        "title": "Interviewing Tina Huang | Fellow YouTuber and Data Enthusiast",
+        "published": "2022-10-13T11:00:07Z",
+        "views": 9802,
+        "likes": 333,
+        "comments": 20,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "zW3qJUeJLWc",
+        "title": "Interviewing Luke Barousse | Arch-Nemesis and Fellow YouTuber",
+        "published": "2022-10-11T11:00:42Z",
+        "views": 7810,
+        "likes": 340,
+        "comments": 32,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "m1AkWK_ODLM",
+        "title": "When Best Friends Work Together (ft. Luke Barousse)",
+        "published": "2022-10-04T10:30:09Z",
+        "views": 17203,
+        "likes": 720,
+        "comments": 84,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Pfq-8pGzgg4",
+        "title": "Data Analyst Live Stream | Riding out Hurricane Ian",
+        "published": "2022-10-01T01:48:31Z",
+        "views": 6825,
+        "likes": 211,
+        "comments": 8,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "pixlHHe_lNQ",
+        "title": "Full Power BI Guided Project | Microsoft Power BI for Beginners",
+        "published": "2022-09-27T10:30:19Z",
+        "views": 642948,
+        "likes": 11640,
+        "comments": 577,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "3NV5Jtbhfcw",
+        "title": "Popular Visualizations in Power BI | Microsoft Power BI for Beginners",
+        "published": "2022-09-20T10:30:00Z",
+        "views": 225744,
+        "likes": 4352,
+        "comments": 84,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "1cfrQLoJMPI",
+        "title": "Guided Portfolio Projects on Coursera | Python, SQL, Excel, Power BI, and Tableau",
+        "published": "2022-09-13T10:30:00Z",
+        "views": 61251,
+        "likes": 2187,
+        "comments": 96,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "9j_EBt3RNrs",
+        "title": "How to use Bins and Lists in Power BI | Microsoft Power BI for Beginners",
+        "published": "2022-09-06T10:30:02Z",
+        "views": 172607,
+        "likes": 3499,
+        "comments": 63,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "m0h3Ghl6mgY",
+        "title": "How to use Conditional Formatting in Power BI | Microsoft Power BI for Beginners",
+        "published": "2022-08-30T10:30:10Z",
+        "views": 287824,
+        "likes": 4146,
+        "comments": 70,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "50D__p6jdEI",
+        "title": "Top 8 Mistakes Beginner Data Analyst's Make | CareerFoundry Webinar",
+        "published": "2022-08-24T16:15:29Z",
+        "views": 77744,
+        "likes": 2059,
+        "comments": 76,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "tRCGGlMI19M",
+        "title": "Interviewing Ken Jee | The Face of Data Science on YouTube",
+        "published": "2022-08-23T10:30:19Z",
+        "views": 7699,
+        "likes": 259,
+        "comments": 15,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "0QZBnhofU_U",
+        "title": "CareerFoundry Data Analytics Bootcamp Review | Bootcamp + Intro + Free Course Review",
+        "published": "2022-08-16T10:30:00Z",
+        "views": 29310,
+        "likes": 685,
+        "comments": 130,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ulFY20KTzFQ",
+        "title": "How to use Drill Down in Power BI | Microsoft Power BI for Beginners",
+        "published": "2022-08-09T10:30:11Z",
+        "views": 341521,
+        "likes": 5465,
+        "comments": 105,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "PEc29sRZoTM",
+        "title": "Best Courses for Alternative Analyst Jobs | Marketing Analyst, Business Analyst, Financial Analyst",
+        "published": "2022-08-02T10:30:05Z",
+        "views": 21102,
+        "likes": 877,
+        "comments": 75,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "DlEkWd-8VXA",
+        "title": "250k Subscriber Live Stream!!",
+        "published": "2022-07-26T13:19:48Z",
+        "views": 4178,
+        "likes": 156,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "vcijg0gUXSg",
+        "title": "How to use DAX in Power BI | Microsoft Power BI for Beginners",
+        "published": "2022-07-26T10:30:12Z",
+        "views": 381319,
+        "likes": 6805,
+        "comments": 268,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "gCg47n_TlFc",
+        "title": "Tech Layoffs and Hiring Freezes | The Great Resignation | Alex The Analyst Show | Episode 23",
+        "published": "2022-07-19T10:30:06Z",
+        "views": 22083,
+        "likes": 609,
+        "comments": 125,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "sW5LoDA1ssM",
+        "title": "How to Create and Manage Relationships in Power BI | Microsoft Power BI for Beginners",
+        "published": "2022-07-12T10:30:22Z",
+        "views": 488682,
+        "likes": 7671,
+        "comments": 183,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "4nsdARJGzJ0",
+        "title": "Machine Learning Specialization on Coursera | Review",
+        "published": "2022-07-05T10:30:01Z",
+        "views": 26894,
+        "likes": 824,
+        "comments": 63,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_QvQxm4dptI",
+        "title": "Meta Marketing Analytics Professional Certificate on Coursera | Review",
+        "published": "2022-06-28T10:30:07Z",
+        "views": 41651,
+        "likes": 1034,
+        "comments": 99,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "HX2TabgkzHo",
+        "title": "Google's Secret Hiring Platform | Found in the Google Data Analytics Certification",
+        "published": "2022-06-21T10:30:09Z",
+        "views": 45834,
+        "likes": 1629,
+        "comments": 131,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "gP-AxNi6uxo",
+        "title": "How to use Power Query in Power BI | Microsoft Power BI for Beginners",
+        "published": "2022-06-14T10:30:08Z",
+        "views": 628696,
+        "likes": 9209,
+        "comments": 141,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "KB2CtEDrglY",
+        "title": "Automating Crypto Website API Pull Using Python | Data Analyst Project",
+        "published": "2022-06-07T10:30:10Z",
+        "views": 96203,
+        "likes": 1545,
+        "comments": 131,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "2HfSFdPEFRg",
+        "title": "How to use a Public API | Using a Public API with Python",
+        "published": "2022-05-31T10:30:01Z",
+        "views": 78321,
+        "likes": 2227,
+        "comments": 96,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "g0m5sEHPU-s",
+        "title": "How to Install Power BI | Building First Visualization | Microsoft Power BI for Beginners",
+        "published": "2022-05-24T10:30:06Z",
+        "views": 941351,
+        "likes": 14617,
+        "comments": 341,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Q7i6zxHVj2Q",
+        "title": "MySQL vs Postgresql vs Microsoft SQL Server Management Tools | Which Option is Best?",
+        "published": "2022-05-17T10:30:06Z",
+        "views": 190937,
+        "likes": 3722,
+        "comments": 291,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ddn-2r1j_OU",
+        "title": "Top 3 Tips to Stop Procrastinating to be Successful",
+        "published": "2022-05-10T10:30:05Z",
+        "views": 33647,
+        "likes": 1670,
+        "comments": 155,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Pf-9pjJK1e0",
+        "title": "SQL vs NoSQL | What's the Difference?",
+        "published": "2022-05-03T10:30:03Z",
+        "views": 71342,
+        "likes": 2022,
+        "comments": 70,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "-bSkREem8dM",
+        "title": "Database vs Data Warehouse vs Data Lake | What is the Difference?",
+        "published": "2022-04-26T10:30:00Z",
+        "views": 1081083,
+        "likes": 27211,
+        "comments": 357,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "xKdtP3IZbnU",
+        "title": "How I Manage My Time Working 60+ Hours Per Week | Alex The Analyst Show | Episode 22",
+        "published": "2022-04-20T10:30:09Z",
+        "views": 12164,
+        "likes": 328,
+        "comments": 161,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "GsAXOr715AU",
+        "title": "200k Livestream! | Shaving | Puppies | Giveaway",
+        "published": "2022-04-14T13:29:42Z",
+        "views": 3192,
+        "likes": 133,
+        "comments": 11,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "2JnlQ8jwWbE",
+        "title": "Things I HATE About Being a Data Analyst",
+        "published": "2022-04-12T10:30:00Z",
+        "views": 36838,
+        "likes": 1519,
+        "comments": 200,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "hNTNZ00cZig",
+        "title": "Best Website to Practice Technical Interview Questions",
+        "published": "2022-04-05T10:30:07Z",
+        "views": 20536,
+        "likes": 687,
+        "comments": 56,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "gz2j5NBESSs",
+        "title": "Pros and Cons of Working Remote | Alex The Analyst Show | Episode 21",
+        "published": "2022-03-29T10:30:17Z",
+        "views": 7222,
+        "likes": 275,
+        "comments": 158,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "opJgMj1IUrc",
+        "title": "Full Project in Excel | Excel Tutorials for Beginners",
+        "published": "2022-03-22T10:30:15Z",
+        "views": 1234269,
+        "likes": 24939,
+        "comments": 1318,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "yRWkSKRYCaI",
+        "title": "Top 5 Non-Technical Skills for Data Analysts",
+        "published": "2022-03-15T10:30:18Z",
+        "views": 22620,
+        "likes": 829,
+        "comments": 72,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_jmiEGZ6PIY",
+        "title": "Cleaning Data in Excel | Excel Tutorials for Beginners",
+        "published": "2022-03-01T11:30:14Z",
+        "views": 828055,
+        "likes": 16360,
+        "comments": 387,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "4A8LV6fObYA",
+        "title": "Tableau Data Analyst Certification Review",
+        "published": "2022-02-22T11:30:01Z",
+        "views": 73650,
+        "likes": 1694,
+        "comments": 131,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "MPENhkuSo0Q",
+        "title": "Job Title Alternatives for Data Analysts",
+        "published": "2022-02-15T11:30:07Z",
+        "views": 26705,
+        "likes": 1020,
+        "comments": 94,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "3irO29PJQHs",
+        "title": "Best Coursera Courses for Data Analysts in 2022",
+        "published": "2022-02-08T11:30:01Z",
+        "views": 127417,
+        "likes": 5872,
+        "comments": 219,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "uHJFJUIYNAo",
+        "title": "Understanding Your Data Analyst Salary Offer | What To Know Before Accepting",
+        "published": "2022-02-01T11:30:10Z",
+        "views": 21213,
+        "likes": 720,
+        "comments": 61,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "gMAHXrty6wI",
+        "title": "Charts in Excel | Excel Tutorials for Beginners",
+        "published": "2022-01-25T11:30:18Z",
+        "views": 229333,
+        "likes": 5257,
+        "comments": 109,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "BIUFr9srS78",
+        "title": "How I became a Data Analytics Manager | Alex The Analyst Show | Episode 20",
+        "published": "2022-01-18T11:30:02Z",
+        "views": 23746,
+        "likes": 867,
+        "comments": 359,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_eZRkmRfVTM",
+        "title": "Conditional Formatting in Excel | Excel Tutorials for Beginners",
+        "published": "2022-01-11T11:30:08Z",
+        "views": 319510,
+        "likes": 6332,
+        "comments": 140,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "s3JmRxs53W4",
+        "title": "150k Subscriber Livestream!!",
+        "published": "2022-01-10T14:59:31Z",
+        "views": 3505,
+        "likes": 159,
+        "comments": 7,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "yDG5KiiOZcQ",
+        "title": "How To Become A Data Analyst In 2022",
+        "published": "2022-01-04T11:30:11Z",
+        "views": 498790,
+        "likes": 21773,
+        "comments": 628,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Z7hPEwCzk2s",
+        "title": "XLOOKUP in Excel | Excel Tutorials for Beginners",
+        "published": "2021-12-28T11:30:06Z",
+        "views": 388653,
+        "likes": 7549,
+        "comments": 282,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "XRPyj7cKVsQ",
+        "title": "Formulas in Excel | Excel Tutorials for Beginners",
+        "published": "2021-12-21T11:30:07Z",
+        "views": 641716,
+        "likes": 12515,
+        "comments": 587,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "lH7HfwUFnYA",
+        "title": "Pivot Tables in Excel | Excel Tutorials for Beginners",
+        "published": "2021-12-14T11:30:07Z",
+        "views": 1297388,
+        "likes": 24767,
+        "comments": 554,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "zOR0-nygfDE",
+        "title": "Full Beginner Project in Tableau | Tableau Tutorials for Beginners",
+        "published": "2021-12-07T11:30:11Z",
+        "views": 381388,
+        "likes": 7188,
+        "comments": 548,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "A4SVUF-fTwc",
+        "title": "How to use Joins in Tableau | Tableau Tutorials for Beginners",
+        "published": "2021-11-23T11:30:02Z",
+        "views": 200718,
+        "likes": 4953,
+        "comments": 79,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "FnTunxd8tAM",
+        "title": "Top 5 Major Red Flags in Job Descriptions",
+        "published": "2021-11-18T11:30:08Z",
+        "views": 18503,
+        "likes": 955,
+        "comments": 71,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "-_z_aphWSEo",
+        "title": "Truth About My Job (Song) - As a Data Analyst",
+        "published": "2021-11-08T11:30:01Z",
+        "views": 12315,
+        "likes": 941,
+        "comments": 110,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "pL0jEjeM5hI",
+        "title": "How to Grow Your Analytics Career | Alteryx Webinar Oct 2021 | Tips to Break Into Analytics",
+        "published": "2021-10-26T10:00:23Z",
+        "views": 11534,
+        "likes": 343,
+        "comments": 34,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "eg_5EAUXs5o",
+        "title": "Choosing a Domain to Make More Money",
+        "published": "2021-10-19T10:00:16Z",
+        "views": 21286,
+        "likes": 993,
+        "comments": 77,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ebjDwX8sUMk",
+        "title": "How to Create Visualizations in Tableau | Tableau Tutorials for Beginners",
+        "published": "2021-10-05T11:30:14Z",
+        "views": 239972,
+        "likes": 5141,
+        "comments": 232,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "f6qxxtWkaUg",
+        "title": "How to use Calculated Fields and Bins in Tableau | Tableau Tutorials for Beginners",
+        "published": "2021-09-28T11:30:07Z",
+        "views": 310652,
+        "likes": 6266,
+        "comments": 109,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "6xv1KvCMF1Q",
+        "title": "How to Install Tableau and Create First Visualization | Tableau Tutorials for Beginners",
+        "published": "2021-09-21T11:30:01Z",
+        "views": 999434,
+        "likes": 21483,
+        "comments": 477,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "465x3JmMJYU",
+        "title": "How NOT to Become a Data Analyst (Funny?)",
+        "published": "2021-09-07T11:30:01Z",
+        "views": 17575,
+        "likes": 708,
+        "comments": 114,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Ns1ZpTxQnUE",
+        "title": "100k Subscriber Play Button Unboxing",
+        "published": "2021-08-31T11:30:04Z",
+        "views": 2697,
+        "likes": 237,
+        "comments": 96,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "HiOtQMcI5wg",
+        "title": "Amazon Web Scraping Using Python | Data Analyst Portfolio Project",
+        "published": "2021-08-24T11:30:01Z",
+        "views": 330878,
+        "likes": 7101,
+        "comments": 728,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "CUa30M_FPhk",
+        "title": "Interviewing with PwC for a Senior Data Analyst Position",
+        "published": "2021-08-17T11:30:01Z",
+        "views": 102387,
+        "likes": 2681,
+        "comments": 157,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "DKrSgSy6F1o",
+        "title": "100k Livestream | Announcing Giveaway Winners | Trimming Mustache | Answering Questions",
+        "published": "2021-08-13T14:38:59Z",
+        "views": 4760,
+        "likes": 191,
+        "comments": 26,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_zxPx1PQCqI",
+        "title": "I Am No Longer a Data Analyst | Turning Down PwC | New Job",
+        "published": "2021-08-11T11:30:05Z",
+        "views": 143437,
+        "likes": 4385,
+        "comments": 480,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "UGF49YZZRNc",
+        "title": "When To Start Applying To Your First Data Analyst Job",
+        "published": "2021-07-21T11:30:04Z",
+        "views": 93535,
+        "likes": 4831,
+        "comments": 246,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "aLp-6C-p-T0",
+        "title": "Why You Need to Stop Taking Courses (From an Ex-Course Addict)",
+        "published": "2021-07-13T11:30:00Z",
+        "views": 131109,
+        "likes": 5608,
+        "comments": 362,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ocdwh0KYeUs",
+        "title": "How to Create a Portfolio Website for FREE",
+        "published": "2021-06-29T11:30:13Z",
+        "views": 840887,
+        "likes": 17999,
+        "comments": 856,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "iPYVYBtUTyE",
+        "title": "Data Analyst Portfolio Project | Correlation in Python | Project 4/4",
+        "published": "2021-06-22T11:30:05Z",
+        "views": 219188,
+        "likes": 3702,
+        "comments": 540,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "dMHWOhgzUhU",
+        "title": "How To Get a Data Analyst Job (with No Experience)",
+        "published": "2021-06-08T11:30:12Z",
+        "views": 508730,
+        "likes": 21426,
+        "comments": 616,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "A-LkxegXFX8",
+        "title": "My Wife Answers Subscribers Questions About Me | Alex The Analyst Show | Episode 19",
+        "published": "2021-06-03T11:30:01Z",
+        "views": 6505,
+        "likes": 241,
+        "comments": 109,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "RJw-GSXXguA",
+        "title": "Favorite Tableau and Power BI Courses on Udemy",
+        "published": "2021-06-01T11:30:03Z",
+        "views": 35131,
+        "likes": 890,
+        "comments": 86,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "8rO7ztF4NtU",
+        "title": "Data Analyst Portfolio Project | Data Cleaning in SQL | Project 3/4",
+        "published": "2021-05-25T11:30:01Z",
+        "views": 483744,
+        "likes": 8761,
+        "comments": 893,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "QILNlRvJlfQ",
+        "title": "Data Analyst Portfolio Project | Tableau Visualization | Project 2/4",
+        "published": "2021-05-18T11:30:04Z",
+        "views": 437957,
+        "likes": 6652,
+        "comments": 474,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "SVv0WwPzaUg",
+        "title": "Asking My Family What I Do For a Living",
+        "published": "2021-05-11T11:00:08Z",
+        "views": 3793,
+        "likes": 194,
+        "comments": 55,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "qfyynHBFOsM",
+        "title": "Data Analyst Portfolio Project | SQL Data Exploration | Project 1/4",
+        "published": "2021-05-04T11:00:31Z",
+        "views": 2372020,
+        "likes": 39659,
+        "comments": 4534,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "m1KcNV-Zhmc",
+        "title": "Advanced SQL Tutorial | Subqueries",
+        "published": "2021-04-20T11:00:32Z",
+        "views": 462079,
+        "likes": 9638,
+        "comments": 248,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "IZRe0nwkuXc",
+        "title": "Data Analyst Q/A #6 | Why Am I Not a Data Scientist?",
+        "published": "2021-04-15T11:00:06Z",
+        "views": 22598,
+        "likes": 819,
+        "comments": 141,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "9RRQtNnq3s0",
+        "title": "Google vs IBM Data Analytics Certificates | Which is Better?",
+        "published": "2021-04-13T11:00:04Z",
+        "views": 398215,
+        "likes": 12972,
+        "comments": 643,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "qewHAdfzLOw",
+        "title": "Data Analyst Reacts: How to Go From Data Analyst to Data Scientist",
+        "published": "2021-04-06T11:00:12Z",
+        "views": 28872,
+        "likes": 969,
+        "comments": 85,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "bHssBHfHWmU",
+        "title": "Laptops for Data Analysts |  Specifications + Recommendations",
+        "published": "2021-03-30T11:00:18Z",
+        "views": 208116,
+        "likes": 4334,
+        "comments": 334,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "A4OVjWeVb10",
+        "title": "Best Machine Learning Courses on Coursera",
+        "published": "2021-03-23T11:00:02Z",
+        "views": 65535,
+        "likes": 1907,
+        "comments": 83,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "SIseim20_Dc",
+        "title": "Will Data Analysts Be Automated? | Alex The Analyst | Episode 18",
+        "published": "2021-03-18T11:00:08Z",
+        "views": 16708,
+        "likes": 485,
+        "comments": 118,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "NrBJmtD0kEw",
+        "title": "Advanced SQL Tutorial | Stored Procedures + Use Cases",
+        "published": "2021-03-16T11:00:07Z",
+        "views": 534506,
+        "likes": 8949,
+        "comments": 203,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "wnapnTAMj68",
+        "title": "Google Data Analytics Professional Certificate | It's Finally Here!",
+        "published": "2021-03-12T12:00:17Z",
+        "views": 375390,
+        "likes": 11214,
+        "comments": 1161,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "duMcYRtQITA",
+        "title": "Google Data Analytics Certificate | Coming Out Soon!",
+        "published": "2021-03-04T12:15:01Z",
+        "views": 51856,
+        "likes": 2349,
+        "comments": 314,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "QG1fo7LFesA",
+        "title": "Reviewing Your Data Analyst Resumes | Part 2",
+        "published": "2021-03-02T12:00:08Z",
+        "views": 25764,
+        "likes": 596,
+        "comments": 77,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "pYRG5X7110M",
+        "title": "Best Course to Learn Statistics for Data Analysis",
+        "published": "2021-02-25T12:00:13Z",
+        "views": 137215,
+        "likes": 3239,
+        "comments": 91,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "NViKsiGP4TY",
+        "title": "DataQuest Review | Is it Worth it?",
+        "published": "2021-02-23T12:00:19Z",
+        "views": 26225,
+        "likes": 436,
+        "comments": 46,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "1gdKC5O0Pwc",
+        "title": "R vs Python | Which is Better for Data Analysis?",
+        "published": "2021-02-16T12:00:00Z",
+        "views": 244792,
+        "likes": 5310,
+        "comments": 426,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "GQj6_6V_jVA",
+        "title": "Advanced SQL Tutorial | String Functions + Use Cases",
+        "published": "2021-02-04T12:00:04Z",
+        "views": 198372,
+        "likes": 4725,
+        "comments": 155,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "RF0LE3hYFrI",
+        "title": "Advanced SQL Tutorial | Temp Tables",
+        "published": "2021-02-02T12:00:13Z",
+        "views": 289359,
+        "likes": 6083,
+        "comments": 149,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "8o-O6pR6yAE",
+        "title": "IBM Data Analyst Certificate Study Session",
+        "published": "2021-01-30T15:33:41Z",
+        "views": 5377,
+        "likes": 174,
+        "comments": 22,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "eFDbE5Yunj0",
+        "title": "IBM Data Analyst Professional Certificate by Coursera | Is it Worth it?",
+        "published": "2021-01-26T12:00:22Z",
+        "views": 138027,
+        "likes": 3330,
+        "comments": 310,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "D9bNctNnAig",
+        "title": "DataCamp Review | Is it Worth it?",
+        "published": "2021-01-21T12:00:03Z",
+        "views": 215763,
+        "likes": 4306,
+        "comments": 270,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "VsztBAEtC7c",
+        "title": "Best Python Course for Data Analysts",
+        "published": "2021-01-19T12:00:09Z",
+        "views": 57156,
+        "likes": 1386,
+        "comments": 119,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "T3KMZoXrVTQ",
+        "title": "Top 5 Data Analyst Skills",
+        "published": "2021-01-12T12:00:07Z",
+        "views": 35294,
+        "likes": 1423,
+        "comments": 170,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "tJaDicmRW7s",
+        "title": "Best Industries for Data Analysts in 2021 | Alex The Analyst Show | Episode 17",
+        "published": "2021-01-07T12:00:28Z",
+        "views": 15715,
+        "likes": 503,
+        "comments": 146,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "hfRcaRw_atI",
+        "title": "Top 5 Data Analyst Interview Mistakes",
+        "published": "2021-01-05T12:00:10Z",
+        "views": 110585,
+        "likes": 2711,
+        "comments": 73,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "aPDOGxrONy0",
+        "title": "2020 Year End Review + Upcoming Giveaway Details",
+        "published": "2020-12-31T12:00:01Z",
+        "views": 1593,
+        "likes": 140,
+        "comments": 101,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "w25ZjL0OqT4",
+        "title": "Data Analyst Resume | Everything You Need to Know | Alex The Analyst Show | Episode 16",
+        "published": "2020-12-24T12:00:19Z",
+        "views": 42647,
+        "likes": 1216,
+        "comments": 137,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "EWPeAXrF3zg",
+        "title": "Solving Medium Level SQL LeetCode Questions | Part 2/3",
+        "published": "2020-12-22T12:00:04Z",
+        "views": 12511,
+        "likes": 261,
+        "comments": 34,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ru0Xdvxd37Q",
+        "title": "Entry vs Mid vs Senior Level Data Analyst | Alex The Analyst Show | Episode 15",
+        "published": "2020-12-17T12:00:12Z",
+        "views": 47760,
+        "likes": 1563,
+        "comments": 207,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "BAVPAYWAoC4",
+        "title": "Data Engineer vs Data Analyst | Which Is Right For You?",
+        "published": "2020-12-15T12:00:08Z",
+        "views": 88178,
+        "likes": 2849,
+        "comments": 145,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "whgwEwA5SHU",
+        "title": "How to Find Out Your Coworkers Salary | Alex The Analyst Show | Episode 14",
+        "published": "2020-12-10T12:00:30Z",
+        "views": 3276,
+        "likes": 98,
+        "comments": 56,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "K1WeoKxLZ5o",
+        "title": "Advanced SQL Tutorial | CTE (Common Table Expression)",
+        "published": "2020-12-08T12:00:05Z",
+        "views": 459248,
+        "likes": 6909,
+        "comments": 202,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "0HRgbb1PcDQ",
+        "title": "Data Analyst Salary (Expectations, Bonuses, 401K, ESPP) | Alex The Analyst Show | Episode 13",
+        "published": "2020-12-03T12:00:00Z",
+        "views": 23435,
+        "likes": 737,
+        "comments": 190,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "D6XNlTfglW4",
+        "title": "Intermediate SQL Tutorial | Partition By",
+        "published": "2020-12-01T12:04:43Z",
+        "views": 325900,
+        "likes": 7154,
+        "comments": 204,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "MQ5UUNjWgug",
+        "title": "Data Analyst Q/A LIVE #5 | AMA",
+        "published": "2020-11-28T17:07:30Z",
+        "views": 4955,
+        "likes": 131,
+        "comments": 18,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "JikLVP9DkPs",
+        "title": "Completely REALISTIC Jobs on LinkedIn | Alex The Analyst Show | Episode 12",
+        "published": "2020-11-25T11:00:05Z",
+        "views": 25040,
+        "likes": 887,
+        "comments": 161,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "yzqpYs7dIqY",
+        "title": "Completely Unrealistic Jobs on LinkedIn | Alex The Analyst Show | Episode 11",
+        "published": "2020-11-19T15:00:26Z",
+        "views": 14770,
+        "likes": 574,
+        "comments": 205,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "7uH7_DThtX0",
+        "title": "Top 3 Tips on Using LinkedIn to Land a Job",
+        "published": "2020-11-17T14:11:52Z",
+        "views": 377358,
+        "likes": 12863,
+        "comments": 257,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "GGLF2jLo8J4",
+        "title": "What is No Code Analytics? | Alex The Analyst Show | Episode 10",
+        "published": "2020-11-12T12:34:08Z",
+        "views": 3991,
+        "likes": 123,
+        "comments": 81,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "BGBXnNvWdQ4",
+        "title": "Solving LeetCode SQL Interview Questions | Part 1/3",
+        "published": "2020-11-10T15:02:50Z",
+        "views": 28643,
+        "likes": 724,
+        "comments": 67,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "PurMLMKNX0I",
+        "title": "What is Analytics Consulting? With John Ariansen | Alex The Analyst Show | Episode 9",
+        "published": "2020-11-05T15:43:17Z",
+        "views": 14232,
+        "likes": 400,
+        "comments": 118,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "pvxNYyJuiqA",
+        "title": "Data Analyst Skills Path | What Skills You NEED to Know",
+        "published": "2020-11-03T15:13:12Z",
+        "views": 78393,
+        "likes": 3606,
+        "comments": 269,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "rZpfNh28nFI",
+        "title": "Data Analyst Q&A LIVE #4",
+        "published": "2020-10-30T15:13:53Z",
+        "views": 3620,
+        "likes": 104,
+        "comments": 25,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "brxnKIy6Cek",
+        "title": "Asking My Wife Your Questions About Me | Alex The Analyst Show | Episode 8",
+        "published": "2020-10-27T16:06:53Z",
+        "views": 14751,
+        "likes": 563,
+        "comments": 224,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ySq0cgkZiX4",
+        "title": "Top 10 Udemy Courses for Data Analysts",
+        "published": "2020-10-22T15:14:21Z",
+        "views": 210851,
+        "likes": 5333,
+        "comments": 305,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "aJ9Q10v8Nrc",
+        "title": "Data Analyst Certifications | Are They Worth It? | Alex The Analyst Show | Episode 7",
+        "published": "2020-10-20T14:08:32Z",
+        "views": 180912,
+        "likes": 6189,
+        "comments": 984,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "C2ik_qR5GOU",
+        "title": "Working at a Startup vs Fortune 500 Company | Alex The Analyst Show | Episode 6",
+        "published": "2020-10-15T15:33:32Z",
+        "views": 4943,
+        "likes": 185,
+        "comments": 74,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "mLUzFXPPa4I",
+        "title": "Top 10 Coursera Courses for Data Analysts",
+        "published": "2020-10-13T14:40:18Z",
+        "views": 119505,
+        "likes": 5007,
+        "comments": 287,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "XmFhpoS6Etk",
+        "title": "Imposter Syndrome in Tech | Alex The Analyst Show | Episode 5",
+        "published": "2020-10-08T14:26:27Z",
+        "views": 7788,
+        "likes": 380,
+        "comments": 176,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "1xT68oeQTd0",
+        "title": "Data Analyst Expectations vs Reality",
+        "published": "2020-10-06T14:52:33Z",
+        "views": 76072,
+        "likes": 2784,
+        "comments": 187,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "eTsHJoMmhYQ",
+        "title": "Covid and the Data Analyst Job Market | Alex The Analyst Show | Episode 4",
+        "published": "2020-10-01T13:53:17Z",
+        "views": 7483,
+        "likes": 253,
+        "comments": 161,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "8SolrjsGqzE",
+        "title": "Self Taught vs Boot Camp vs Degree | Alex The Analyst Show | Episode 3",
+        "published": "2020-09-24T15:29:17Z",
+        "views": 46141,
+        "likes": 1525,
+        "comments": 715,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "SKsjWzzz4mY",
+        "title": "Top 5 Reasons You'll Be a Good Data Analyst",
+        "published": "2020-09-22T13:03:29Z",
+        "views": 15038,
+        "likes": 618,
+        "comments": 82,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Z2AachB309o",
+        "title": "How I Changed Careers to Become a Data Analyst | Alex The Analyst Show | Episode 2",
+        "published": "2020-09-10T13:16:00Z",
+        "views": 419249,
+        "likes": 12130,
+        "comments": 3804,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "_gP-DH0iZLw",
+        "title": "Top 5 Reasons Data Analytics is a Good Career Choice",
+        "published": "2020-09-08T14:15:55Z",
+        "views": 44984,
+        "likes": 1311,
+        "comments": 72,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "-Inc1be4zSg",
+        "title": "The Hiring Process from an Interviewer's Perspective | Alex The Analyst Show | Episode 1",
+        "published": "2020-09-03T15:38:28Z",
+        "views": 23868,
+        "likes": 720,
+        "comments": 85,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "CsMh7Ykmnw4",
+        "title": "Top 5 Reasons Not to Lie on Your Resume",
+        "published": "2020-09-01T12:29:45Z",
+        "views": 12822,
+        "likes": 215,
+        "comments": 119,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ho2vzKPAD50",
+        "title": "Live Data Analyst Q&A #3",
+        "published": "2020-08-29T14:37:52Z",
+        "views": 3243,
+        "likes": 100,
+        "comments": 43,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "5MZo2RoS8Yo",
+        "title": "Data Analyst Career Path | How to Become a Data Analyst + What to Do Next",
+        "published": "2020-08-20T13:46:16Z",
+        "views": 132331,
+        "likes": 4648,
+        "comments": 269,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "M2ySRYpo9S0",
+        "title": "Top 5 Reasons Not to Become a Data Analyst",
+        "published": "2020-08-12T14:52:19Z",
+        "views": 929100,
+        "likes": 19692,
+        "comments": 1039,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ncXgqGePvwI",
+        "title": "Data Analyst Bootcamps | Are They Worth It?",
+        "published": "2020-08-05T13:14:01Z",
+        "views": 35637,
+        "likes": 581,
+        "comments": 92,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ywZXpfdqg1o",
+        "title": "What Does a Data Analyst Actually Do?",
+        "published": "2020-07-29T13:48:00Z",
+        "views": 1121567,
+        "likes": 21393,
+        "comments": 524,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "IqQCBytyATo",
+        "title": "Data Analyst Question and Answer | Answering Your YouTube Questions",
+        "published": "2020-07-22T14:35:55Z",
+        "views": 5226,
+        "likes": 182,
+        "comments": 66,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "MpIi4HtCiVk",
+        "title": "Scraping Data Off Twitter Using Python | Twitterscraper + NLP + Data Visualization",
+        "published": "2020-07-15T14:00:20Z",
+        "views": 55760,
+        "likes": 1387,
+        "comments": 159,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "G4syHs3M82E",
+        "title": "Data Analyst vs Business Analyst | Which Is Right For You?",
+        "published": "2020-07-03T14:17:52Z",
+        "views": 809213,
+        "likes": 20147,
+        "comments": 588,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "appOFpF2pFg",
+        "title": "Best Free Online Courses for Data Analysts",
+        "published": "2020-06-23T13:55:50Z",
+        "views": 58636,
+        "likes": 2756,
+        "comments": 95,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "B2SPC3Wz1R8",
+        "title": "Best Online Courses for Data Analysts",
+        "published": "2020-06-17T14:57:22Z",
+        "views": 191739,
+        "likes": 9648,
+        "comments": 426,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "fUpChfNN5Uo",
+        "title": "Data Scientist vs Data Analyst | Which Is Right For You?",
+        "published": "2020-06-10T15:49:15Z",
+        "views": 799948,
+        "likes": 24331,
+        "comments": 857,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Dk7he_yEs4U",
+        "title": "Intermediate SQL Tutorial | Aliasing",
+        "published": "2020-06-04T14:00:10Z",
+        "views": 159984,
+        "likes": 4156,
+        "comments": 104,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "LJtFgnHGAos",
+        "title": "Data Analyst Q&A LIVE",
+        "published": "2020-05-31T13:54:38Z",
+        "views": 13925,
+        "likes": 276,
+        "comments": 52,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ziurEoqEcO4",
+        "title": "Data Analyst Interviews | Salary Negotiation",
+        "published": "2020-05-27T15:13:50Z",
+        "views": 28587,
+        "likes": 877,
+        "comments": 27,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "rLKC--8UYSw",
+        "title": "Data Analyst Interview Questions | What To Say vs What NOT To Say",
+        "published": "2020-05-20T14:03:02Z",
+        "views": 81565,
+        "likes": 1912,
+        "comments": 35,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "sua7xKN0cPc",
+        "title": "SQL Interview Questions and Answers for Beginners | Data Analyst Interview Questions",
+        "published": "2020-05-13T15:00:26Z",
+        "views": 138615,
+        "likes": 3478,
+        "comments": 113,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "fweZQqB0nwQ",
+        "title": "Data Analyst Interview Questions | Phone + In-Person Interview Questions",
+        "published": "2020-05-06T15:20:18Z",
+        "views": 90285,
+        "likes": 1734,
+        "comments": 61,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "oXAwKZWfbW0",
+        "title": "Day in the Life of a Data Analyst | Fortune 500 Edition (During Quarantine)",
+        "published": "2020-04-23T13:08:33Z",
+        "views": 15705,
+        "likes": 527,
+        "comments": 52,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "bhnrIforc7s",
+        "title": "Intermediate SQL Tutorial | Updating/Deleting Data",
+        "published": "2020-04-16T12:58:52Z",
+        "views": 163547,
+        "likes": 3584,
+        "comments": 144,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "tYBOMw7Ob8E",
+        "title": "Intermediate SQL Tutorial | Having Clause",
+        "published": "2020-04-09T16:01:02Z",
+        "views": 200393,
+        "likes": 5015,
+        "comments": 92,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Twusw__OzA8",
+        "title": "Intermediate SQL Tutorial | Case Statement | Use Cases",
+        "published": "2020-04-02T15:16:37Z",
+        "views": 332200,
+        "likes": 7838,
+        "comments": 441,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "lYKkro6rKm0",
+        "title": "Intermediate SQL Tutorial | Unions | Union Operator",
+        "published": "2020-03-26T16:51:37Z",
+        "views": 287385,
+        "likes": 5411,
+        "comments": 116,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "9URM1_2S0ho",
+        "title": "Intermediate SQL Tutorial | Inner/Outer Joins | Use Cases",
+        "published": "2020-03-19T15:40:58Z",
+        "views": 593104,
+        "likes": 9638,
+        "comments": 478,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "qzZU6LAtIig",
+        "title": "Day in the Life of a Data Analyst | Fortune 500 Edition",
+        "published": "2020-03-11T13:44:54Z",
+        "views": 127366,
+        "likes": 2595,
+        "comments": 255,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "LXwfzIRD-Ds",
+        "title": "SQL Basics Tutorial For Beginners | Group By + Order By Statements | 4/4",
+        "published": "2020-03-03T15:06:36Z",
+        "views": 346968,
+        "likes": 8401,
+        "comments": 237,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "A9TOuDZTPDU",
+        "title": "SQL Basics Tutorial For Beginners | Where Statement | 3/4",
+        "published": "2020-03-02T16:01:01Z",
+        "views": 365455,
+        "likes": 6274,
+        "comments": 155,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "PyYgERKq25I",
+        "title": "SQL Basics Tutorial For Beginners | Select + From Statements | 2/4",
+        "published": "2020-03-01T17:02:28Z",
+        "views": 533826,
+        "likes": 7583,
+        "comments": 301,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "RSlqWnP-Dy8",
+        "title": "SQL Basics Tutorial For Beginners | Installing SQL Server Management Studio and Create Tables | 1/4",
+        "published": "2020-03-01T00:50:38Z",
+        "views": 1510778,
+        "likes": 19005,
+        "comments": 2048,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "9o9loJpG-t4",
+        "title": "Data Analyst Fact Check |  84k Average Starting Salary?? | The Career Force 2020 Data Analyst Salary",
+        "published": "2020-02-26T15:11:22Z",
+        "views": 26161,
+        "likes": 854,
+        "comments": 161,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Lacbh0VoT3g",
+        "title": "Data Analyst Resume | Reviewing YOUR Data Analyst Resumes!",
+        "published": "2020-02-24T16:34:51Z",
+        "views": 28071,
+        "likes": 567,
+        "comments": 41,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "oZKs2xMbXQE",
+        "title": "Data Analyst Salary in 2020",
+        "published": "2020-02-19T15:43:59Z",
+        "views": 8378,
+        "likes": 160,
+        "comments": 26,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "N8f7NtDpbxA",
+        "title": "Working With a Recruiter to Land Your First Job as a Data Analyst | LinkedIn Recruiters",
+        "published": "2020-02-14T18:03:34Z",
+        "views": 15488,
+        "likes": 659,
+        "comments": 39,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "wcKzdRVsMOw",
+        "title": "Switching Careers to Become a Data Analyst | How I Made the Switch",
+        "published": "2020-02-11T15:03:18Z",
+        "views": 51585,
+        "likes": 1845,
+        "comments": 253,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Ns-8Jsa3mEM",
+        "title": "Data Analyst Resume | Complete Guide To Creating A Data Analyst Resume | Tips + Templates + Examples",
+        "published": "2020-02-06T16:00:52Z",
+        "views": 128957,
+        "likes": 3630,
+        "comments": 105,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "4rfr6A3lO-Y",
+        "title": "Data Analyst Resume | Reviewing My Resume! | Fortune 500 Data Analyst",
+        "published": "2020-01-30T14:07:55Z",
+        "views": 87593,
+        "likes": 1832,
+        "comments": 63,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "OTq2NRy_AGs",
+        "title": "Working at a Big Company Vs Small Company | Told by a Fortune 500 Data Analyst",
+        "published": "2020-01-25T16:38:39Z",
+        "views": 16434,
+        "likes": 443,
+        "comments": 23,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "ya28cb3zFGE",
+        "title": "Data Analyst Salary | 100k with No Experience",
+        "published": "2020-01-23T03:16:09Z",
+        "views": 66859,
+        "likes": 2256,
+        "comments": 217,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "Hsi2BG0SOiQ",
+        "title": "Truth About Big Companies | Told by a Fortune 500 Data Analyst",
+        "published": "2020-01-21T03:52:15Z",
+        "views": 10378,
+        "likes": 373,
+        "comments": 22,
+        "subscribers": 1330000
+    },
+    {
+        "video_id": "6lQzbk6_OTw",
+        "title": "Top 3 Data Analyst Skills in 2020",
+        "published": "2020-01-17T14:31:39Z",
+        "views": 32904,
+        "likes": 1539,
+        "comments": 144,
+        "subscribers": 1330000
+    }
+]
