@@ -272,3 +272,6 @@ A hands-on ETL project focused on:
 ---
 
 **Built with Python + YouTube API + Power BI**
+
+<img width="1108" height="618" alt="WhatsApp Image 2026-05-01 at 4 56 37 PM" src="https://github.com/user-attachments/assets/3ffd5bab-3eff-4069-9122-02eddb7f5389" />
+
